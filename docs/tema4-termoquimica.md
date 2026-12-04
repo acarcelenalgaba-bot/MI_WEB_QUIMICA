@@ -31,6 +31,12 @@ Las variables termodinámicas también describen el estado de un sistema pero s�
 
 De las funciones o variables de estado solo podemos calcular la variación de su valor entre dos estados de equilibrio.
 
+**Ejemplo:** Si estudiamos la reacción de un trozo de cinc con ácido clorhídrico en un vaso de precipitados:
+*   **Sistema**: el conjunto formado por el cinc, el ácido y el gas hidrógeno que se desprende.
+*   **Entorno**: el vaso, el aire que lo rodea y la mesa donde se apoya.
+*   **Universo**: sistema + entorno.
+*   **Pared**: las paredes del vaso (si es de vidrio, permite el intercambio de calor → pared diatérmica).
+
 ### **1.2 Principio cero de la termodinámica.** {: .caja-subtitulo }
 
 Si dos cuerpos están en equilibrio térmico con un tercero de forma separada, también lo están entre sí.
@@ -38,6 +44,8 @@ Si dos cuerpos están en equilibrio térmico con un tercero de forma separada, t
 El principio establece que para todo sistema existe una propiedad denominada **temperatura** que es común a todos los sistemas que se encuentran en equilibrio térmico mutuo.
 
 En palabras simples, el principio dice que si se pone un objeto con cierta temperatura en contacto con otro a distinta temperatura, ambos intercambian calor hasta que sus temperaturas se igualan.
+
+**Ejemplo:** Introducimos una cuchara de metal fría (a 10 ºC) en un vaso de agua caliente (a 60 ºC). Al cabo de un tiempo, la cuchara y el agua alcanzan la misma temperatura (por ejemplo, 40 ºC). Decimos entonces que ambos cuerpos están en **equilibrio térmico** entre sí.
 
 ![...](imagenes/tema04/principio_cero.png){ style="display: block; margin: 0 auto; width: 40%; height: auto;" }
 
@@ -63,6 +71,12 @@ $\ce{Q}$ y $\ce{W}$ se consideran **positivos** si **entra** energía en el sist
 *   $\ce{W > 0 \rightarrow}$ trabajo realizado sobre el sistema.
 *   $\ce{W < 0 \rightarrow}$ trabajo realizado por el sistema.
 
+**Ejemplo:** Un gas absorbe 500 J de calor del entorno y, además, el entorno realiza sobre él un trabajo de 200 J. Calcula la variación de energía interna.
+
+$$\ce{\Delta U = Q + W = +500 J + 200 J = +700 J}$$
+
+La energía interna del sistema **aumenta** en 700 J (ambas energías entran en el sistema).
+
 ![...](imagenes/tema04/sistema_entorno.png){ style="display: block; margin: 0 auto; width: 60%; height: auto;" }
 
 ### **El trabajo en termodinámica** {: .caja-subtitulo }
@@ -79,6 +93,16 @@ $$\ce{W = - P * \Delta V}$$
 
 *   **Expansión**: $\ce{\Delta V > 0}$ y $\ce{W < 0 \rightarrow}$ Trabajo realizado por el sistema.
 *   **Compresión**: $\ce{\Delta V < 0}$ y $\ce{W > 0 \rightarrow}$ Trabajo realizado sobre el sistema.
+
+**Ejemplo:** Un gas se expande a presión constante de 2 atm desde 5 L hasta 8 L. Calcula el trabajo realizado en julios.
+
+$$\ce{W = - P \cdot \Delta V = - 2\, atm \cdot (8 - 5)\, L = - 6\, atm \cdot L}$$
+
+Para expresarlo en julios: $\ce{1\, atm \cdot L = 101,3\, J}$
+
+$$\ce{W = - 6 \cdot 101,3\, J = - 607,8\, J}$$
+
+El signo negativo indica que el **sistema realiza trabajo** sobre el entorno (se expande).
 
 Si el volumen es constante ($\ce{V = cte}$), el trabajo es nulo ($\ce{W = 0}$) y por tanto:
 
@@ -109,6 +133,20 @@ Utilizando la expresión de la ecuación de estado $\ce{p \cdot V = n \cdot R \c
 $\ce{\Delta H = \Delta U + \Delta n \cdot R \cdot T}$
 { style="border: 2px solid #320d71; border-radius: 12px; padding: 15px; text-align: center; width: fit-content; margin: 20px auto; display: block; background-color: #eae7ec;" }
 
+**Ejemplo:** En la reacción de síntesis del amoníaco:
+
+$$\ce{N2 (g) + 3 H2 (g) \rightarrow 2 NH3 (g)}$$
+
+Calculamos la variación del número de moles de gas:
+
+$$\ce{\Delta n = n_{productos} - n_{reactivos} = 2 - (1 + 3) = -2 mol}$$
+
+Si conocemos $\ce{\Delta U = -87,5 kJ}$, la entalpía será:
+
+$$\ce{\Delta H = \Delta U + \Delta n \cdot R \cdot T = -87,5 + (-2) \cdot 8,31 \cdot 10^{-3} \cdot 298 = -92,5 kJ}$$
+
+Observa que $\ce{\Delta H < 0}$, por lo que la reacción es **exotérmica**.
+
 Si $\ce{p = cte}$, el calor intercambiado con el entorno (calor de reacción) es igual a la entalpía de la reacción $\ce{\Delta H}$:
 
 *   **Reacción endotérmica**: $\ce{\qquad Q = \Delta H_r > 0 \qquad \rightarrow \qquad H_{productos} > H_{reactivos}}$
@@ -127,6 +165,8 @@ $$\ce{H2 (g) + \dfrac {1}{2} O2 (g) \rightarrow H2O (g) \qquad \qquad \Delta H =
 El **diagrama de entalpía** representa gráficamente la variación de entalpía de un proceso, relacionando la entalpía del sistema inicialmente (entalpía de los reactivos) con la entalpía del sistema al final del proceso (entalpía de los productos)
 
 ![...](imagenes/tema04/diagramas_entalpicos.png){ style="display: block; margin: 0 auto; width: 80%; height: auto;" }
+
+**Interpretación de un diagrama entálpico:** En una reacción exotérmica, la entalpía de los reactivos es **mayor** que la de los productos; la diferencia entre ambas es $\ce{\Delta H_r < 0}$ y se libera energía en forma de calor. En una reacción endotérmica ocurre lo contrario: los productos tienen **mayor** entalpía que los reactivos, $\ce{\Delta H_r > 0}$, y el sistema absorbe energía.
 
 ## **4. Entalpía de reacción**.
 
@@ -165,7 +205,7 @@ $$\ce{C (s), O2 (g), N2 (g), H2 (g) \quad \rightarrow \quad \Delta H_f = 0}$$
 
 $$\ce{ H2 (g) + \dfrac{1}{2} O2 (g) \rightarrow H2O (l)} $$
 
-$$\ce{ \Delta H_r = -285,8 \, kJ \Rightarrow \Delta H_f^\circ [H2O (l)] = -285,8 \, kJ} $$
+$$\ce{ \Delta H_r = -285,8 \, kJ \Rightarrow \Delta H_f^\circ [H2O (l)] = -285,8 \, kJ } $$
 
 El cambio de entalpía estándar para una reacción es igual a la suma de las entalpías estándar de formación de los productos menos la suma de las entalpías estándar de formación de los reactivos:
 
@@ -288,6 +328,16 @@ Para una reacción química:
 $\ce{\Delta S_r = \sum S_{productos} - \sum S_{reactivos} }$
 { style="border: 2px solid #320d71; border-radius: 12px; padding: 15px; text-align: center; width: fit-content; margin: 20px auto; display: block; background-color: #eae7ec;" }
 
+**Ejemplo:** Calcula la variación de entropía estándar para la reacción:
+
+$$\ce{N2 (g) + 3 H2 (g) \rightarrow 2 NH3 (g)}$$
+
+**Datos:** $\ce{S^\circ [N2(g)] = 191,6\ J/K}$; $\ce{S^\circ [H2(g)] = 130,7\ J/K}$; $\ce{S^\circ [NH3(g)] = 192,5\ J/K}$
+
+$$\ce{\Delta S_r = [2 \cdot 192,5] - [191,6 + 3 \cdot 130,7] = 385 - 583,7 = -198,7\ J/K}$$
+
+El signo negativo indica que el sistema **aumenta su orden** (4 mol de gas → 2 mol de gas).
+
 *   $S^\circ$ representa la entropía estándar de una sustancia a 1 atm y 25 ºC.
 *   La entropía de un gas es mucho mayor que la de un líquido o sólido: **$S_{\text{sólido}} < S_{\text{líquido}} \ll S_{\text{gas}}$**.
 
@@ -336,6 +386,14 @@ $\ce{\Delta G = \sum G_{productos} - \sum G_{reactivos}}$
 *   Si $\ce{\Delta G_r = 0}$ el sistema está en **equilibrio**.
 
 ![...](imagenes/tema04/gibbs.png){ style="display: block; margin: 0 auto; width: 90%; height: auto;" }
+
+**Ejemplo:** Para la reacción de síntesis del amoníaco $\ce{N2 (g) + 3 H2 (g) \rightarrow 2 NH3 (g)}$, sabiendo que $\ce{\Delta H^\circ = -92,2 kJ}$ y $\ce{\Delta S^\circ = -198,7 J/K = -0,1987 kJ/K}$, calcula $\ce{\Delta G^\circ}$ a 298 K e indica si es espontánea.
+
+$$\ce{\Delta G^\circ = \Delta H^\circ - T \cdot \Delta S^\circ = -92,2 - 298 \cdot (-0,1987) = -92,2 + 59,2 = -33,0 kJ}$$
+
+Como $\ce{\Delta G^\circ < 0}$, la reacción es **espontánea** a 298 K.
+
+> **Nota importante:** en la ecuación $\ce{\Delta G = \Delta H - T\Delta S}$ es imprescindible **usar las mismas unidades** para $\ce{\Delta H}$ y para $\ce{T\Delta S}$ (normalmente kJ y kJ/K). Este es un error muy habitual en los ejercicios de examen.
 
 ### **Energía libre y tipos de reacciones** {: .caja-subtitulo }
 
