@@ -460,6 +460,6 @@ $ \ce{\hspace{10cm} CaCO3 (s) \rightarrow CaO (s) + CO2 (g)} $
 
 El término entrópico ($\ce{-T \cdot \Delta S < 0}$) favorece la espontaneidad, mientras que el entálpico ($\ce{\Delta H > 0}$) la desfavorece. La temperatura a la cual ambos términos se contrarrestan es:
 
-$$\ce{\Delta G^\circ = \Delta H^\circ \ - T \cdot \Delta S^\circ = 0 \Rightarrow T = \dfrac {\ce{\Delta H^\circ}}{\ce{\Delta S^\circ}} = \dfrac {\ce{178,2}}{\ce{0,1610}} = 1107  K}$$
+$\ce{\hspace{7cm} \Delta G^\circ = \Delta H^\circ \ - T \cdot \Delta S^\circ = 0 \quad \Rightarrow \quad T = \dfrac {\ce{\Delta H^\circ}}{\ce{\Delta S^\circ}} = \dfrac {\ce{178,2}}{\ce{0,1610}} = 1107  K}$
 
 Por tanto, a 1107 K (834 ºC) la reacción está en equilibrio. A temperaturas mayores, el término entrópico domina y $\ce{\Delta G < 0}$, siendo la reacción espontánea.
