@@ -353,7 +353,7 @@ Una **reacción es espontánea** si $\ce{\Delta S_{total} > 0}$. En un proceso q
 
 **Ejemplo:** Corrosión espontánea del hierro
 
-$$\ce{ 2 Fe (s) + \dfrac{3}{2} O2 (g) + 3 H2O \rightarrow 2 Fe(OH)3(s) \qquad \Delta S_{sistema} < 0 }$$
+$$\ce{ 2 Fe (s) + \dfrac{3}{2} O2 (g) + 3 H2O (l) \rightarrow 2 Fe(OH)3(s) \qquad \Delta S_{sistema} < 0 }$$
 
 Durante la reacción se desprende calor que pasa al entorno, el cual aumenta su entropía, de forma que $\ce{\Delta S_{total} > 0}$.
 
@@ -389,26 +389,26 @@ $\ce{\Delta G = \sum G_{productos} - \sum G_{reactivos}}$
 
 **Ejemplo:** Para la reacción de síntesis del amoníaco $\ce{N2 (g) + 3 H2 (g) \rightarrow 2 NH3 (g)}$, sabiendo que $\ce{\Delta H^\circ = -92,2 kJ}$ y $\ce{\Delta S^\circ = -198,7 J/K = -0,1987 kJ/K}$, calcula $\ce{\Delta G^\circ}$ a 298 K e indica si es espontánea.
 
-$$\ce{\Delta G^\circ = \Delta H^\circ - T \cdot \Delta S^\circ = -92,2 - 298 \cdot (-0,1987) = -92,2 + 59,2 = -33,0 kJ}$$
+$$\ce{\Delta G^\circ = \Delta H^\circ \ - T \cdot \Delta S^\circ = -92,2 - 298 \cdot (-0,1987) = -92,2 + 59,2 = -33,0 kJ}$$
 
 Como $\ce{\Delta G^\circ < 0}$, la reacción es **espontánea** a 298 K.
 
-> **Nota importante:** en la ecuación $\ce{\Delta G = \Delta H - T\Delta S}$ es imprescindible **usar las mismas unidades** para $\ce{\Delta H}$ y para $\ce{T\Delta S}$ (normalmente kJ y kJ/K). Este es un error muy habitual en los ejercicios de examen.
+**Nota importante:** en la ecuación $\ce{\Delta G = \Delta H - T\Delta S}$ es imprescindible **usar las mismas unidades** para $\ce{\Delta H}$ y para $\ce{T\Delta S}$ (normalmente kJ y kJ/K). Este es un error muy habitual en los ejercicios de examen.
 
 ### **Energía libre y tipos de reacciones** {: .caja-subtitulo }
 
 Atendiendo al signo de $\ce{\Delta H}$ y $\ce{\Delta S}$, tenemos cuatro casos posibles: $\ce{ \qquad \Delta G = \Delta H - T \cdot \Delta S }$
 
-<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; font-size: 20px;">
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; table-layout: auto; font-size: 20px;">
   <thead>
     <tr style="background-color: rgb(252, 234, 234);">
-      <th style="width: 1%; white-space: nowrap; text-align: center;">Caso</th>
+      <th style="width: 65px; white-space: nowrap; text-align: center;">Caso</th>
       <th style="text-align: left;">Descripción de la reacción</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="width: 1%; white-space: nowrap; text-align: center; vertical-align: top; font-weight: bold;">1.</td>
+      <td style="width: 65px; white-space: nowrap; text-align: center; vertical-align: top; font-weight: bold;">1.</td>
       <td>
         <strong>Reacciones exotérmicas ($\ce{\Delta H < 0}$) con aumento de desorden ($\ce{\Delta S > 0}$)</strong>:<br><br>
         Primer término de la ecuación: $\ce{\Delta H < 0}$; Segundo término de la ecuación: $\ce{- T \cdot \Delta S < 0}$<br><br>
@@ -416,7 +416,7 @@ Atendiendo al signo de $\ce{\Delta H}$ y $\ce{\Delta S}$, tenemos cuatro casos p
       </td>
     </tr>
     <tr>
-      <td style="width: 1%; white-space: nowrap; text-align: center; vertical-align: top; font-weight: bold;">2.</td>
+      <td style="width: 65px; white-space: nowrap; text-align: center; vertical-align: top; font-weight: bold;">2.</td>
       <td>
         <strong>Reacciones endotérmicas ($\ce{\Delta H > 0}$) con aumento de desorden ($\ce{\Delta S > 0}$)</strong>:<br><br>
         Primer término de la ecuación: $\ce{\Delta H > 0}$; Segundo término de la ecuación: $\ce{- T \cdot \Delta S < 0}$
@@ -425,7 +425,7 @@ Atendiendo al signo de $\ce{\Delta H}$ y $\ce{\Delta S}$, tenemos cuatro casos p
       </td>
     </tr>
     <tr>
-      <td style="width: 1%; white-space: nowrap; text-align: center; vertical-align: top; font-weight: bold;">3.</td>
+      <td style="width: 65px; white-space: nowrap; text-align: center; vertical-align: top; font-weight: bold;">3.</td>
       <td>
         <strong>Reacciones exotérmicas ($\ce{\Delta H < 0}$) con aumento de orden ($\ce{\Delta S < 0}$)</strong>:<br><br>
         Primer término de la ecuación: $\ce{\Delta H < 0}$; Segundo término de la ecuación: $\ce{- T \cdot \Delta S > 0}$<br><br>
@@ -433,7 +433,7 @@ Atendiendo al signo de $\ce{\Delta H}$ y $\ce{\Delta S}$, tenemos cuatro casos p
       </td>
     </tr>
     <tr>
-      <td style="width: 1%; white-space: nowrap; text-align: center; vertical-align: top; font-weight: bold;">4.</td>
+      <td style="width: 65px; white-space: nowrap; text-align: center; vertical-align: top; font-weight: bold;">4.</td>
       <td>
         <strong>Reacciones endotérmicas ($\ce{\Delta H > 0}$) con aumento de orden ($\ce{\Delta S < 0}$)</strong>:<br><br>
         Primer término de la ecuación: $\ce{\Delta H > 0}$; Segundo término de la ecuación: $\ce{- T \cdot \Delta S > 0}$<br><br>
@@ -442,8 +442,6 @@ Atendiendo al signo de $\ce{\Delta H}$ y $\ce{\Delta S}$, tenemos cuatro casos p
     </tr>
   </tbody>
 </table>
-
-
 
 ![...](imagenes/tema04/tipos_reacciones.png){ style="display: block; margin: 0 auto; width: 40%; height: auto;" }
 
