@@ -330,11 +330,16 @@ $\ce{\Delta S_r = \sum S_{productos} - \sum S_{reactivos} }$
 
 **Ejemplo:** Calcula la variación de entropía estándar para la reacción:
 
-$$\ce{N2 (g) + 3 H2 (g) \rightarrow 2 NH3 (g)}$$
+$\ce{\hspace{5cm} N2 (g) + 3 H2 (g) \rightarrow 2 NH3 (g)}$
 
 **Datos:** $\ce{S^\circ [N2(g)] = 191,6\ J/K}$; $\ce{S^\circ [H2(g)] = 130,7\ J/K}$; $\ce{S^\circ [NH3(g)] = 192,5\ J/K}$
 
-$$\ce{\Delta S_r = [2 \cdot 192,5] - [191,6 + 3 \cdot 130,7] = 385 - 583,7 = -198,7\ J/K}$$
+Aplicamos la ecuación de la entropía: $\ce{\hspace{0.25cm} \Delta S_r = \sum S_{productos} - \sum S_{reactivos} }$
+
+Para nuestro caso particular: $\ce{\hspace{0.25cm} \Delta S_r = 2 * S (NH3) - (S (N2) + 3 * S (H2)) }$
+
+
+$\ce{\hspace{5cm} \Delta S_r = (2 \cdot 192,5) - (191,6 + 3 \cdot 130,7) = 385 - 583,7 = -198,7\ J/K}$
 
 El signo negativo indica que el sistema **aumenta su orden** (4 mol de gas → 2 mol de gas).
 
