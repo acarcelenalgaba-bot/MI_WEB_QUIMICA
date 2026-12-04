@@ -52,7 +52,7 @@ En el S.I. las **unidades** de la **velocidad de reacción** son
     border-radius: 6px; 
     box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
 ">
-$$\ce{mol \cdot l^{-1} \cdot s^{-1}}$$
+$$\ce{mol * l^{-1} * s^{-1}}$$
 </div>
 
 Definida de esta manera, y dado el ajuste de la reacción, se hace evidente que estas velocidades no son iguales, dado que dependen del coeficiente estequiométrico, pudiendo afirmarse:
@@ -68,6 +68,28 @@ Definida de esta manera, y dado el ajuste de la reacción, se hace evidente que 
 ">
 $$\ce{\textrm{v} = - \dfrac {\ce{1}}{\ce{a}} * \dfrac {\ce{d[A]}}{\ce{dt}} = - \dfrac {\ce{1}}{\ce{b}} * \dfrac {\ce{d[B]}}{\ce{dt}} =  \dfrac {\ce{1}}{\ce{c}} * \dfrac {\ce{d[C]}}{\ce{dt}} = \dfrac {\ce{1}}{\ce{d}} * \dfrac {\ce{d[D]}}{\ce{dt}}}$$
 </div>
+
+**Ejemplo**
+
+Para la reacción en fase gaseosa: $\ce{\hspace{0.5cm} 2 N2O5 (g) \rightarrow 4 NO2 (g) + O2 (g)}$
+
+en un experimento se observa que la concentración de $\ce{N2O5}$ pasa de $0{,}100\ \ce{mol* L^{-1}}$ a $0{,}060\ \ce{mol* L^{-1}}$ en $20\ \ce{s}$.
+
+**a)** Calcula la velocidad media de desaparición del $\ce{N2O5}$.
+
+**b)** Calcula la velocidad media de formación del $\ce{O2}$ y la velocidad de reacción.
+
+**Solución**
+
+a) $\ce{\hspace{0.5cm} v_{N_2O_5} = -\dfrac{\Delta[\ce{N2O5}]}{\ce{\Delta t}} = -\dfrac{\ce{0,060-0,100}}{20} = 2,0*10^{-3}\ mol* L^{-1}* s^{-1}}$
+
+b) Por la estequiometría, por cada 2 mol de $\ce{N2O5}$ que desaparecen se forma 1 mol de $\ce{O2}$:
+
+$$\ce{v_{O_2} = \dfrac{1}{2}\,v_{N_2O_5} = 1,0*10^{-3}\ mol* L^{-1}* s^{-1}}$$
+
+Y la velocidad de reacción única (dividiendo por los coeficientes):
+
+$\ce{\hspace{1cm} \textrm{v} = -\dfrac{1}{2}\dfrac{\ce{\Delta[N2O5]}}{\ce{\Delta t}} = \dfrac{\ce{\Delta[O2]}}{\ce{\Delta t}} = 1,0*10^{-3}\ mol* L^{-1}* s^{-1}}$$
 
 ### **Ecuación de velocidad** {: .caja-subtitulo}
 
@@ -115,11 +137,11 @@ b) Indica los órdenes parciales respecto de A y B y escribe la ecuación cinét
 
 Si la velocidad de reacción sólo depende de la concentración del reactivo A, aparte de también depender de la temperatura, y se duplica su valor al duplicar la concentración de A, el orden de reacción respecto a éste reactivo es 1. La ecuación cinética de la reacción es: 
 
-$$\ce{\textrm{v} = k \cdot [A]}$$
+$$\ce{\textrm{v} = k * [A]}$$
 
 c) Indica las unidades de la velocidad de reacción y de la constante cinética.
 
-Las unidades de la velocidad de reacción son $\ce{mol \cdot L^{-1} \cdot s^{-1}}$. Despejando de la ecuación cinética la constante de velocidad, sustituyendo las variables que
+Las unidades de la velocidad de reacción son $\ce{mol * L^{-1} * s^{-1}}$. Despejando de la ecuación cinética la constante de velocidad, sustituyendo las variables que
 se conocen por sus unidades y operando, se obtienen las unidades de dicha
 constante:
 
@@ -148,43 +170,43 @@ Se ve que al triplicar la concentración de $\ce{NO}$ se triplica la velocidad, 
 
 El razonamiento anterior se puede hacer matemáticamente.
 
-La ecuación de velocidad genérica será: $\ce{\quad \textrm{v} = k \cdot [NO]^{\alpha} \cdot [H2]^{\beta}}$
+La ecuación de velocidad genérica será: $\ce{\quad \textrm{v} = k * [NO]^{\alpha} * [H2]^{\beta}}$
 
 Sustituyendo los datos de las dos primeras experiencias:
 
-$\ce{3\cdot10^{-5} = k \cdot (0,005)^{\alpha} \cdot (0,0025)^{\beta} \quad \quad (1)}$
+$\ce{3*10^{-5} = k * (0,005)^{\alpha} * (0,0025)^{\beta} \quad \quad (1)}$
 
-$\ce{9\cdot10^{-5} = k \cdot (0,015)^{\alpha} \cdot (0,0025)^{\beta} \quad \quad (2)}$
+$\ce{9*10^{-5} = k * (0,015)^{\alpha} * (0,0025)^{\beta} \quad \quad (2)}$
 
 Dividiendo 2 entre 1:
 
-$\ce{\dfrac {(2)}{(1)} \quad \quad \dfrac {9\cdot10^{-5}}{3\cdot10^{-5}} = \dfrac {k \cdot (0,015)^{\alpha} \cdot (0,0025)^{\beta}}{k \cdot (0,005)^{\alpha} \cdot (0,0025)^{\beta}} }$
+$\ce{\dfrac {(2)}{(1)} \quad \quad \dfrac {\ce{9*10^{-5}}}{\ce{3*10^{-5}}} = \dfrac {\ce{k * (0,015)^{\alpha} * (0,0025)^{\beta}}}{\ce{k * (0,005)^{\alpha} * (0,0025)^{\beta}}} }$
 
 Se obtiene $\ce{3 = 3^{\alpha}}$ de donde se deduce que $\ce{\alpha \; = 1}$
 
 Lo mismo se hace para averiguar el valor de $\beta$ usando las experiencias 2 y 3:
 
-$\ce{9\cdot10^{-5} = k \cdot (0,015)^{\alpha} \cdot (0,0025)^{\beta} \quad \quad (2)}$
+$\ce{9*10^{-5} = k * (0,015)^{\alpha} * (0,0025)^{\beta} \quad \quad (2)}$
 
-$\ce{3,6\cdot10^{-4} = k \cdot (0,015)^{\alpha} \cdot (0,010)^{\beta} \quad \quad (3)}$
+$\ce{3,6*10^{-4} = k * (0,015)^{\alpha} * (0,010)^{\beta} \quad \quad (3)}$
 
 Dividiendo 3 entre 2:
 
-$\ce{\dfrac {(3)}{(2)} \quad \quad \dfrac {3,6\cdot10^{-4}}{9\cdot10^{-5}} = \dfrac {k \cdot (0,015)^{\alpha} \cdot (0,010)^{\beta}}{k \cdot (0,015)^{\alpha} \cdot (0,0025)^{\beta}} }$
+$\ce{\dfrac {(3)}{(2)} \quad \quad \dfrac {\ce{3,6*10^{-4}}{9*10^{-5}}} = \dfrac {\ce{k * (0,015)^{\alpha} * (0,010)^{\beta}}}{\ce{k * (0,015)^{\alpha} * (0,0025)^{\beta}}} }$
 
 Se obtiene $\ce{4 = 4^{\beta}}$ de donde se deduce que $\ce{\beta \; = 1}$
 
 El orden total será: $\ce{\quad \alpha \; + \beta \; = 1 + 1 = 2}$
 
-Y la ecuación de velociadad será: $\ce{\quad \textrm{v} = k \cdot [NO] \cdot [H2]}$
+Y la ecuación de velociadad será: $\ce{\quad \textrm{v} = k * [NO] * [H2]}$
 
 La constante k que nos piden la podemos obtener de cualquiera de las tres experiencias sustituyendo los valores y despejando.
 
 Por ejemplo, de la segunda: 
 
-$\ce{9 \cdot 10^{-5} = k \cdot (0,015)^1 \cdot (0,0025)^1}$; despejando
+$\ce{\ce{9 * 10^{-5} = k * (0,015)^1 * (0,0025)^1}}$; despejando
 
-$\ce{k = \dfrac {9 \cdot 10^{-5}}{0,015 \cdot 0,0025} = 2,4 \; mol^{-1}\cdot l\cdot s^{-1}}$
+$\ce{k = \dfrac {\ce{9 * 10^{-5}}}{\ce{0,015 * 0,0025}} = 2,4 \; mol^{-1}* l* s^{-1}}$
 
 ## **3. Mecanismo de reacción**
 
@@ -196,13 +218,13 @@ En las reacciones **elementales** (y solo en ellas) se denomina **molecularidad*
 
 Supongamos que la reacción $\ce{A + 2 B \rightarrow AB2}$ es elemental.
 
-En este caso $\ce{\textrm{v} = k \cdot [A]^1 \cdot [B]^2}$, y significa que se produce en un solo choque de tres moléculas: una de A y dos de B.
+En este caso $\ce{\textrm{v} = k * [A]^1 * [B]^2}$, y significa que se produce en un solo choque de tres moléculas: una de A y dos de B.
 
 Una reacción es **compleja** cuando el transcurso de la misma se representa por **varias ecuaciones estequiométricas**, las cuales representan **varias etapas**.
 
 Supongamos ahora que para la reacción global $\ce{\quad A + 2 B \rightarrow AB2}$
 
-La ecuación cinética es: $\ce{\textrm{v} = k \cdot [A]^1 \cdot [B]^1}$, como vemos, los órdenes de reacción no coinciden con los coeficientes estequiométricos. Eso es una **pista** para saber que la **reacción es compleja** y transcurre a través de **varias etapas**, que podrían ser:
+La ecuación cinética es: $\ce{\textrm{v} = k * [A]^1 * [B]^1}$, como vemos, los órdenes de reacción no coinciden con los coeficientes estequiométricos. Eso es una **pista** para saber que la **reacción es compleja** y transcurre a través de **varias etapas**, que podrían ser:
 
 $$\ce{A + B \rightarrow AB \quad \quad \quad Etapa 1}$$
 
@@ -218,11 +240,11 @@ Para la reacción de oxidación del bromuro de hidrógeno:
 
 $$\ce{4 HBr (g) + O2 (g) \rightarrow 2 Br2 (g) + 2 H2O (g)}$$
 
-Si el proceso se verificara en una sola etapa, la velocidad vendría dada por la expresión: $\ce{\textrm{v} = k \cdot [HBr]^4 \cdot [O2]}$
+Si el proceso se verificara en una sola etapa, la velocidad vendría dada por la expresión: $\ce{\textrm{v} = k * [HBr]^4 * [O2]}$
 
 Sin embargo, se ha obtenido experimentalmente un orden de reacción dos para la ecuación de velocidad: 
 
-$$\ce{\textrm{v} = k \cdot [HBr] \cdot [O2]}$$
+$$\ce{\textrm{v} = k * [HBr] * [O2]}$$
 
 Si el proceso se realizara según la ecuación de reacción sería necesario el choque simultáneo de cuatro moléculas de HBr y una de $\ce{O2}$, cosa prácticamente imposible. Por eso se ha propuesto un mecanismo en varias etapas:
  
@@ -233,6 +255,26 @@ $$\ce{ HBrOO + HBr \rightarrow 2 HBrO \hspace{2.3cm} rápida}$$
 $$\ce{ 2 HBrO + 2 HBr \rightarrow 2 H2O + 2 Br2 \hspace{0.8cm} rápida}$$
 
 Se observa que en todos los procesos son necesarios dos moléculas para verificarse y que la primera reacción de la cadena es lenta, determinando por tanto la velocidad global de la reacción.
+
+**Ejemplo**
+
+Indica la molecularidad y la ecuación de velocidad de las siguientes reacciones elementales:
+
+**a)** $\ce{NO2 (g) + CO (g) \rightarrow NO (g) + CO2 (g)}$
+
+**b)** $\ce{2 NO (g) + O2 (g) \rightarrow 2 NO2 (g)}$
+
+**Solución**
+
+a) Es una reacción elemental **bimolecular** (choque de dos moléculas). Su ecuación de velocidad es:
+
+$$\ce{\textrm{v} = k*[NO2]*[CO]}$$
+
+b) Es una reacción elemental **trimolecular** (choque simultáneo de tres moléculas: 2 de $\ce{NO}$ y 1 de $\ce{O2}$). Su ecuación de velocidad es:
+
+$$\ce{\textrm{v} = k*[NO]^2*[O2]}$$
+
+En ambos casos los órdenes parciales coinciden con los coeficientes estequiométricos, precisamente porque son elementales. Si experimentalmente se obtuviera otra ecuación de velocidad, habría que concluir que la reacción es **compleja** y transcurre en varias etapas.
 
 ## **4. Teoría de las colisiones**
 
@@ -253,7 +295,15 @@ En el dibujo de arriba se aprecian dos tipos de choque:
 - En el superior la orientación es adecuada, y dará lugar a dos moléculas de HI.
 
 - En el inferior la orientación no es adecuada. Será un choque ineficaz y no dará lugar a la formación de HI.
-  
+
+**Ejemplo**
+
+Explica, aplicando la teoría de colisiones, por qué la reacción: $\ce{\hspace{0.25cm} H2 (g) + I2 (g) \rightarrow 2 HI (g) \hspace{0.25cm}}$
+es mucho más rápida a $500\ \ce{^\circ C}$ que a temperatura ambiente, aunque en ambos casos las moléculas chocan entre sí.
+
+**Solución**
+
+A temperatura ambiente la mayoría de las moléculas de $\ce{H2}$ e $\ce{I2}$ poseen una energía cinética media baja, inferior a la **energía de activación**, por lo que la mayoría de los choques son **ineficaces** (no rompen el enlace $\ce{H-H}$ ni el $\ce{I-I}$). Al elevar la temperatura a $500\ \ce{^\circ C}$ aumenta la energía cinética media y, por tanto, la **fracción de moléculas activadas** capaces de superar la energía de activación; además los choques son más frecuentes. El resultado es un aumento muy notable de la velocidad. (La orientación adecuada sigue siendo necesaria, pero el factor determinante aquí es la energía.)
 
 ## **5. Teoría del estado de transición (complejo activado)**
 
@@ -291,20 +341,42 @@ En 1899 Arrhenius propuso un interpretación cuantitativa de la variación de la
     border-radius: 6px; 
     box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
 ">
-$$\ce{k = A \cdot e^{ $\frac {\ce{-Ea}}{\ce{R \cdot T}}$ } }$$
+$$\ce{k = A * e^{ $\frac {\ce{-Ea}}{\ce{R * T}}$ } }$$
 </div>
 
 siendo **R** la **constante de los gases**, **A** una constante llamada **factor de frecuencia** y **Ea** la **energía de activación**.
 
 Esta ecuación puede interpretarse de acuerdo con la teoría del complejo activado.
 
-El **factor de frecuencia A** mide el **número de choques con la orientación adecuada**, mientras que $\text{e}^{ \frac {\ce{-Ea}}{\ce{R \cdot T}} }$ determina la **fracción de moléculas que superan la energía de activación**.
+El **factor de frecuencia A** mide el **número de choques con la orientación adecuada**, mientras que $\text{e}^{ \frac {\ce{-Ea}}{\ce{R * T}} }$ determina la **fracción de moléculas que superan la energía de activación**.
+
+**Ejemplo**
+
+Para una reacción $A \rightarrow B$ se conocen los siguientes datos: energía de los reactivos $= 50\ \ce{kJ/mol}$, energía del complejo activado $= 130\ \ce{kJ/mol}$ y energía de los productos $= 20\ \ce{kJ/mol}$.
+
+**a)** Calcula la energía de activación de la reacción directa.
+
+**b)** Calcula la energía de activación de la reacción inversa.
+
+**c)** Indica si la reacción es exotérmica o endotérmica y calcula $\Delta H$.
+
+**Solución**
+
+a) $\ce{E_a(directa) = E_{complejo} - E_{reactivos} = 130 - 50 = 80\ kJ/mol}$
+
+b) $\ce{E_a(inversa) = E_{complejo} - E_{productos} = 130 - 20 = 110\ kJ/mol}$
+
+c) $\ce{\Delta H = E_{productos} - E_{reactivos} = 20 - 50 = -30\ kJ/mol}$
+
+Como $\Delta H < 0$, la reacción directa es **exotérmica**. Obsérvese que se cumple:
+
+$$\ce{\Delta H = E_a(directa) - E_a(inversa) = 80 - 110 = -30\ kJ/mol}$$
 
 ## **6. Influencia de la temperatura en la velocidad de reacción**
 
 La ecuación de Arrhenius es coherente con lo observado experimentalmente: la velocidad de las reacciones químicas aumenta con la temperatura. Lógico, ya que al aumentar T, aumenta la energía cinética media, (Ecm) de las moléculas, con lo que aumentará el número de choques eficaces.
 
-![...](imagenes/tema05/cq6.png){style="display: block; margin: 0 auto; width: 80%; height: auto; border: 1px solid #333;"}
+![...](imagenes/tema05/cq6.png){style="display: block; margin: 0 auto; width: 60%; height: auto; border: 1px solid #333;"}
 
 ### **Efecto de la temperatura en la velocidad de una reacción** {: .caja-subtitulo}
 
@@ -316,7 +388,7 @@ La gráfica muestra cómo el número de moléculas que tienen una determinada en
 
 Si tomamos logaritmos en la ecuación de Arrhenius:
 
-$$\ce{ln k = ln A - \dfrac {\ce{Ea}}{\ce{R \cdot T}}}$$
+$$\ce{ln k = ln A - \dfrac {\ce{Ea}}{\ce{R * T}}}$$
 
 Que expresada para dos temperaturas diferentes $\ce{T_1}$ y $\ce{T_2}$:
 
@@ -338,13 +410,29 @@ $$\ce{ln \; \dfrac {\ce{k2}}{\ce{k1}} = - \dfrac {\ce{E_a}}{\ce{R}} * $\left( \d
 
 Ecuación que nos permite **calcular la energía de activación de una reacción química** si conocemos las constantes de velocidad a diferentes temperaturas.
 
+**Ejemplo**
+
+La constante de velocidad de una reacción es $\ce{k_1 = 2,0*10^{-3}\ \ce{s^{-1}}}$ a $\ce{300 K}$ y $\ce{k_2 = 8,0*10^{-3} s^{-1}}$ a $\ce{320 K}$. Calcula la energía de activación de la reacción. ($\ce{R = 8,314 \; J*mol^{-1}* K^{-1}}$)
+
+**Solución**
+
+Aplicando:
+
+$$\ce{\ln\dfrac{\ce{k_2}}{\ce{k_1}} = -\dfrac{\ce{E_a}}{\ce{R}}\left(\dfrac{\ce{1}}{\ce{T_2}}-\dfrac{\ce{1}}{\ce{T_1}}\right)}$$
+
+$$\ce{\ln\dfrac{\ce{8,0*10^{-3}}}{\ce{2,0*10^{-3}}} = -\dfrac{\ce{E_a}}{\ce{8,314}}\left(\dfrac{1}{320}-\dfrac{1}{300}\right)}$$
+
+$$\ce{1,386 = -\dfrac{\ce{E_a}}{\ce{8,314}} (-2,083*10^{-4})}$$
+
+$$\ce{E_a = \dfrac{\ce{1,386*8,314}}{\ce{2,083*10^{-4}}} \approx \; 5,53*10^{4} J/mol \approx \; 55,3 kJ/mol}$$
+
 ### **Influencia de la concentración y la presión** {: .caja-subtitulo}
 
 De acuerdo con la teoría de colisiones, para que se produzca una reacción química tienen que chocar entre sí las moléculas reaccionantes. El número de choques será proporcional a la concentración de cada uno de los reactivos.
 
 Este hecho viene recogido en la expresión de la ecuación de velocidad, ya que ésta es proporcional a las concentraciones elevadas a su orden de reacción.
 
-$$\ce{\textrm{v} = k \cdot [A]^{\alpha} \cdot [B]^{\beta}}$$
+$$\ce{\textrm{v} = k * [A]^{\alpha} * [B]^{\beta}}$$
 
 En **reacciones entre gases** si **aumentamos la presión** también **aumentaremos** los choques entre las moléculas y con ello **la velocidad de reacción**.
 
@@ -357,6 +445,28 @@ En las **reacciones heterogéneas**, donde los **reactivos** están en **diferen
 En el caso de un **reactivo sólido**, la **velocidad** **aumentará** cuanto **mayor** sea el **grado de división**. Así las reacciones pueden ser muy rápidas si los reactivos sólidos están finamente divididos.
 
 Las condiciones más propicias para que **una reacción sea rápida** es que se verifique entre **gases** o en **disolución**, ya que entonces la **división** alcanza su **grado máximo**.
+
+**Ejemplo**
+
+Se introduce un trozo de mármol ($\ce{CaCO3}$) en ácido clorhídrico:
+
+$$\ce{CaCO3 (s) + 2 HCl (aq) \rightarrow CaCl2 (aq) + CO2 (g) + H2O (l)}$$
+
+Explica razonadamente cómo varía la velocidad de reacción si:
+
+**a)** se pulveriza el mármol;
+
+**b)** se duplica la concentración de $\ce{HCl}$;
+
+**c)** se calienta el sistema.
+
+**Solución**
+
+a) Al pulverizar aumenta la **superficie de contacto** entre el sólido y el ácido, por lo que la velocidad **aumenta** (reacción heterogénea).
+
+b) Al duplicar $[\ce{HCl}]$ aumentan los choques eficaces entre el ácido y la superficie del sólido, por lo que la velocidad **aumenta**.
+
+c) Al elevar la temperatura aumenta la fracción de moléculas con energía superior a $E_a$, por lo que la velocidad **aumenta** (ecuación de Arrhenius).
 
 ### **Catálisis** {: .caja-subtitulo}
 
@@ -380,24 +490,4 @@ Es necesario indicar que **un catalizador disminuye la energía de activación**
 
 En muchos procesos, sobre todo industriales, el **catalizador** se encuentra en una **fase distinta a la de los reactivos**. Se habla entonces de **catálisis heterogénea**.
 
-En las reacciones catalizadas por catalizadores en estado sólido se produce la adsorción de las moléculas reactivas en unos puntos denominados puntos activos. Una vez las moléculas han quedado adsorbidas se produce una relajación de los enlaces y el choque con orientación adecuada de moléculas de los otros reactivos. Posteriormente se produce la desorción de los productos de reacción quedando el punto activo del catalizador libre para catalizar nuevamente el proceso.
-
-![...](imagenes/tema05/cq9.png){style="display: block; margin: 0 auto; width: 80%; height: auto; border: 1px solid #333;"}
-
-Los catalizadores heterogéneos pueden ser metales de transición finamente divididos, óxidos de dichos metales o zeolitas. Este tipo de catalizadores son muy específicos, así para unos mismos reactivos el cambio de catalizador da lugar a la formación de productos diferentes.
-
-Ciertas sustancias, llamadas **venenos**, **interfieren** e **inutilizan los catalizadores**, bastando pequeñas cantidades de veneno para que el **catalizador pierda su efectividad**.
-
-- **Catálisis enzimática**
-
-Las **reacciones bioquímicas** están **catalizados** por sustancias denominadas **enzimas**. Las enzimas son proteínas de elevado peso molecular y con una conformación determinada.
-
-En la catálisis enzimática **el reactivo**, llamado **sustrato**, **encaja perfectamente** en un punto específico de la superficie de la enzima, tal como una **llave a la cerradura**. Una vez unida al sustrato la enzima cambia su configuración rompiendo así los enlaces del sustrato, produciéndose la reacción y liberándose los productos.
-
-Las **enzimas presentan** una **gran especificidad** tanto respecto a los sustratos como a los productos. Esto es, cada enzima se une a un determinado sustrato y no a otro, a su vez cada enzima da lugar a unos determinados productos.
-
-Las enzimas presentan además una **elevada actividad**.
-
-<!-- ---
-
-[Descargar Tema 4 en PDF](../pdfs/tema4-cinetica/tema4-cinetica.pdf){ .md-button .md-button--primary } -->
+En las reacciones catalizadas por catalizadores en estado sólido se produce la adsorción de las moléculas reactivas en unos puntos denominados puntos activos. Una vez las moléculas han quedado adsorbidas se produce una relajación de los enlaces y el choque con orientación adecuada de moléculas de los otros reactivos
