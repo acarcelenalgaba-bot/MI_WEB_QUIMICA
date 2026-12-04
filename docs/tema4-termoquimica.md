@@ -454,7 +454,7 @@ Atendiendo al signo de $\ce{\Delta H}$ y $\ce{\Delta S}$, tenemos cuatro casos p
 
 **Problema resuelto:** Halla a qué temperatura es espontánea la siguiente reacción, para la cual $\ce{\Delta H^\circ = 178,2 kJ}$ y $\ce{\Delta S^\circ = 0,1610 kJ/K}$:
 
-$ \ce{\hspace{5cm} CaCO3 (s) \rightarrow CaO (s) + CO2 (g)} $
+$ \ce{\hspace{10cm} CaCO3 (s) \rightarrow CaO (s) + CO2 (g)} $
 
 **Solución:**
 
