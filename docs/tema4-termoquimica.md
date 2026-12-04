@@ -404,6 +404,31 @@ Como $\ce{\Delta G^\circ < 0}$, la reacción es **espontánea** a 298 K.
 
 Atendiendo al signo de $\ce{\Delta H}$ y $\ce{\Delta S}$, tenemos cuatro casos posibles: $\ce{ \qquad \Delta G = \Delta H - T \cdot \Delta S }$
 
+- **Caso 1**: Reacciones **exotérmicas** ($\ce{\Delta H < 0}$) con **aumento de desorden** ($\ce{\Delta S > 0}$)
+
+Primer término de la ecuación: $\ce{\Delta H < 0}$; Segundo término de la ecuación: $\ce{- T \cdot \Delta S < 0}$
+
+$\ce{\hspace{5cm} \Delta G < 0}$ a cualquier temperatura. **Siempre espontánea**.
+
+- **Caso 2**: Reacciones **endotérmicas** ($\ce{\Delta H > 0}$) con **aumento de desorden** ($\ce{\Delta S > 0}$)
+
+Primer término de la ecuación: $\ce{\Delta H > 0}$; Segundo término de la ecuación: $\ce{- T \cdot \Delta S < 0}$
+
+$\ce{\hspace{5cm} \Delta G < 0}$ solo a temperaturas altas. **Espontánea a altas temperaturas**.
+
+- **Caso 3**: Reacciones **exotérmicas** ($\ce{\Delta H < 0}$) con **aumento de orden** ($\ce{\Delta S < 0}$)
+
+Primer término de la ecuación: $\ce{\Delta H < 0}$; Segundo término de la ecuación: $\ce{- T \cdot \Delta S > 0}$
+
+$\ce{\hspace{5cm} \Delta G < 0}$ solo a temperaturas bajas. **Espontánea a temperaturas bajas**.
+
+- **Caso 4**: Reacciones **endotérmicas** ($\ce{\Delta H > 0}$) con **aumento de orden** ($\ce{\Delta S < 0}$)
+
+Primer término de la ecuación: $\ce{\Delta H > 0}$; Segundo término de la ecuación: $\ce{- T \cdot \Delta S > 0}$
+
+$\ce{\hspace{5cm} \Delta G > 0}$ siempre. **No espontánea**.
+
+
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; table-layout: auto; font-size: 20px;">
   <thead>
     <tr style="background-color: rgb(252, 234, 234);">
