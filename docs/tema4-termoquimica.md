@@ -344,7 +344,7 @@ $\ce{\hspace{5cm} \Delta S_r = (2 \cdot 192,5) - (191,6 + 3 \cdot 130,7) = 385 -
 El signo negativo indica que el sistema **aumenta su orden** (4 mol de gas → 2 mol de gas).
 
 *   $S^\circ$ representa la entropía estándar de una sustancia a 1 atm y 25 ºC.
-*   La entropía de un gas es mucho mayor que la de un líquido o sólido: **$S_{\text{sólido}} < S_{\text{líquido}} \ll S_{\text{gas}}$**.
+*   La entropía de un gas es mucho mayor que la de un líquido o sólido: **$\ce{S_{\text{sólido}} < S_{\text{líquido}} \ll S_{\text{gas}}}$**.
 
 ![...](imagenes/tema04/entropia.png){ style="display: block; margin: 0 auto; width: 95%; height: auto;" }
 
@@ -454,9 +454,7 @@ Atendiendo al signo de $\ce{\Delta H}$ y $\ce{\Delta S}$, tenemos cuatro casos p
 
 **Problema resuelto:** Halla a qué temperatura es espontánea la siguiente reacción, para la cual $\ce{\Delta H^\circ = 178,2 kJ}$ y $\ce{\Delta S^\circ = 0,1610 kJ/K}$:
 
-$$
- \ce{CaCO3 (s) \rightarrow CaO (s) + CO2 (g)} 
-$$
+$ \ce{\hspace{5cm} CaCO3 (s) \rightarrow CaO (s) + CO2 (g)} $
 
 **Solución:**
 
