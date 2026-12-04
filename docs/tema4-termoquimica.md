@@ -347,13 +347,13 @@ El signo negativo indica que el sistema **aumenta su orden** (4 mol de gas → 2
 
 Relaciona la espontaneidad de un proceso y el aumento de desorden. En un proceso espontáneo hay un incremento neto de entropía total del universo, que comprende tanto al sistema considerado como al entorno:
 
-$$\ce{ \Delta S_{total} = (\Delta S_{sistema} + \Delta S_{entorno}) > 0 }$$
+$\ce{\hspace{5cm} \Delta S_{total} = (\Delta S_{sistema} + \Delta S_{entorno}) > 0 }$
 
 Una **reacción es espontánea** si $\ce{\Delta S_{total} > 0}$. En un proceso que se encuentra en equilibrio la entropía se mantiene constante ($\ce{\Delta S_{total} = 0}$).
 
 **Ejemplo:** Corrosión espontánea del hierro
 
-$$\ce{ 2 Fe (s) + \dfrac{3}{2} O2 (g) + 3 H2O (l) \rightarrow 2 Fe(OH)3(s) \qquad \Delta S_{sistema} < 0 }$$
+$\ce{ \hspace{5cm} 2 Fe (s) + \dfrac{3}{2} O2 (g) + 3 H2O (l) \rightarrow 2 Fe(OH)3(s) \qquad \Delta S_{sistema} < 0 }$
 
 Durante la reacción se desprende calor que pasa al entorno, el cual aumenta su entropía, de forma que $\ce{\Delta S_{total} > 0}$.
 
