@@ -372,13 +372,17 @@ Como $\Delta H < 0$, la reacción directa es **exotérmica**. Obsérvese que se 
 
 $$\ce{\Delta H = E_a(directa) - E_a(inversa) = 80 - 110 = -30\ kJ/mol}$$
 
-## **6. Influencia de la temperatura en la velocidad de reacción**
-
-La ecuación de Arrhenius es coherente con lo observado experimentalmente: la velocidad de las reacciones químicas aumenta con la temperatura. Lógico, ya que al aumentar T, aumenta la energía cinética media, (Ecm) de las moléculas, con lo que aumentará el número de choques eficaces.
-
-![...](imagenes/tema05/cq6.png){style="display: block; margin: 0 auto; width: 60%; height: auto; border: 1px solid #333;"}
+## **6. Factores que influyen en la velocidad de reacción**
 
 ### **Efecto de la temperatura en la velocidad de una reacción** {: .caja-subtitulo}
+
+La ecuación de Arrhenius es coherente con lo observado experimentalmente: la **velocidad de las reacciones químicas aumenta con la temperatura**. Lógico, ya que al aumentar T, aumenta la energía cinética media, ($\ce{Ec_m}$) de las moléculas, con lo que aumentará el número de choques eficaces.
+
+Este efecto puede explicarse a partir de la teoría de colisiones, dado que al aumentar la temperatura aumenta la energía cinética media de las moléculas y con ello el número de choques.
+
+El aumento de la energía cinética de las moléculas conlleva además un mayor número de moléculas que, en el choque, superan la barrera energética que supone la energía de activación, con lo que aumenta considerablemente la velocidad de reacción.
+
+![...](imagenes/tema05/cq6.png){style="display: block; margin: 0 auto; width: 60%; height: auto; border: 1px solid #333;"}
 
 La gráfica muestra cómo el número de moléculas que tienen una determinada energía de activación disminuye a medida que la energía de activación aumenta. A **temperatura más alta** (curva roja), la **proporción de moléculas con la energía suficiente** para producir colisiones eficaces es **más alta**.
 
