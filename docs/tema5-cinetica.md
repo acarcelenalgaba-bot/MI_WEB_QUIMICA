@@ -328,6 +328,26 @@ Según sea el valor de la energía desprendida, con respecto a la energía de ac
 
 ![...](imagenes/tema05/cq5.png){style="display: block; margin: 0 auto; width: 80%; height: auto; border: 1px solid #333;"}
 
+**Ejemplo**
+
+Para la reacción $\ce{H2 (g) + I2 (g) \rightarrow 2 HI (g)}$ se sabe que la energía de los reactivos es $0\ \ce{kJ/mol}$, la del complejo activado es $170\ \ce{kJ/mol}$ y la de los productos es $-9\ \ce{kJ/mol}$.
+
+**a)** Representa e identifica en un diagrama energético los reactivos, el complejo activado y los productos.
+
+**b)** Indica la energía de activación directa y explica por qué el complejo activado es inestable.
+
+**c)** Razona si la reacción directa es exotérmica o endotérmica.
+
+**Solución**
+
+a) En el diagrama, el eje vertical es la energía y el horizontal el transcurso de la reacción. Los reactivos se sitúan a $\ce{0 kJ/mol}$, el complejo activado en un máximo a $\ce{170 kJ/mol}$ (entre corchetes, $\ce{[H\cdots H\cdots I\cdots I]^{\ddagger}}$) y los productos a $\ce{- 9 kJ/mol}$.
+
+![...](imagenes/tema05/complejo.png){style="display: block; margin: 0 auto; width: 50%; height: auto; border: 1px solid #333;"}
+
+b) $\ce{E_{a,\text{directa}} = E_{\text{complejo}} - E_{\text{reactivos}} = 170 - 0 = 170\ \ce{kJ/mol}}$. El complejo activado es muy inestable porque acumula una gran energía potencial (la energía de activación procedente de la energía cinética de las moléculas que chocan) y tiende a evolucionar hacia un estado de menor energía.
+
+c) $\ce{\Delta H = E_{\text{productos}} - E_{\text{reactivos}} = -9 - 0 = -9\ \ce{kJ/mol} < 0}$, luego la reacción directa es **exotérmica**, puesto que se desprende energía.
+
 ### **Energía de activación** {: .caja-subtitulo}
 
 En 1899 Arrhenius propuso un interpretación cuantitativa de la variación de la velocidad de reacción con la temperatura. Propuso para la constante específica de velocidad la siguiente expresión:
@@ -352,13 +372,13 @@ El **factor de frecuencia A** mide el **número de choques con la orientación a
 
 **Ejemplo**
 
-Para una reacción $A \rightarrow B$ se conocen los siguientes datos: energía de los reactivos $= 50\ \ce{kJ/mol}$, energía del complejo activado $= 130\ \ce{kJ/mol}$ y energía de los productos $= 20\ \ce{kJ/mol}$.
+Para una reacción $\ce{A \rightarrow B}$ se conocen los siguientes datos: energía de los reactivos $\ce{= 50 kJ/mol}$, energía del complejo activado $\ce{= 130 kJ/mol}$ y energía de los productos $\ce{= 20 kJ/mol}$.
 
 **a)** Calcula la energía de activación de la reacción directa.
 
 **b)** Calcula la energía de activación de la reacción inversa.
 
-**c)** Indica si la reacción es exotérmica o endotérmica y calcula $\Delta H$.
+**c)** Indica si la reacción es exotérmica o endotérmica y calcula $\ce{\Delta H}$.
 
 **Solución**
 
@@ -368,7 +388,7 @@ b) $\ce{E_a(inversa) = E_{complejo} - E_{productos} = 130 - 20 = 110\ kJ/mol}$
 
 c) $\ce{\Delta H = E_{productos} - E_{reactivos} = 20 - 50 = -30\ kJ/mol}$
 
-Como $\Delta H < 0$, la reacción directa es **exotérmica**. Obsérvese que se cumple:
+Como $\ce{\Delta H < 0}$, la reacción directa es **exotérmica**. Se cumple:
 
 $$\ce{\Delta H = E_a(directa) - E_a(inversa) = 80 - 110 = -30\ kJ/mol}$$
 
@@ -387,6 +407,14 @@ El aumento de la energía cinética de las moléculas conlleva además un mayor 
 La gráfica muestra cómo el número de moléculas que tienen una determinada energía de activación disminuye a medida que la energía de activación aumenta. A **temperatura más alta** (curva roja), la **proporción de moléculas con la energía suficiente** para producir colisiones eficaces es **más alta**.
 
 ![...](imagenes/tema05/cq7.png){style="display: block; margin: 0 auto; width: 80%; height: auto; border: 1px solid #333;"}
+
+**Ejemplo**
+
+La constante de velocidad de una reacción se duplica al pasar de $300\ \ce{K}$ a $310\ \ce{K}$. Razona, aplicando la teoría de colisiones y la ecuación de Arrhenius, por qué la velocidad de reacción aumenta con la temperatura.
+
+**Solución**
+
+Al aumentar la temperatura aumenta la energía cinética media de las moléculas ($\ce{E_{c,m} \propto T}$). Según la teoría de colisiones, esto tiene dos consecuencias: (1) los choques entre moléculas son más frecuentes y (2) una fracción mayor de moléculas posee energía cinética superior a la energía de activación, es decir, hay más moléculas activadas y, por tanto, más choques eficaces. En la ecuación de Arrhenius, $\ce{k = A\,e^{-E_a/(RT)}}$, al aumentar $\ce{T}$ el exponente $\ce{-E_a/(RT)}$ se hace menos negativo, el factor exponencial crece y $\ce{k}$ (y con ella la velocidad) aumenta. Por eso un pequeño incremento de temperatura (10 K) puede duplicar la velocidad.
 
 ### **Constante de velocidad a diferentes temperaturas** {: .caja-subtitulo}
 
@@ -441,6 +469,24 @@ $$\ce{\textrm{v} = k * [A]^{\alpha} * [B]^{\beta}}$$
 En **reacciones entre gases** si **aumentamos la presión** también **aumentaremos** los choques entre las moléculas y con ello **la velocidad de reacción**.
 
 En aquellas **reacciones** donde se **aplica un exceso de reactivo**, aunque no se consiga aumentar la cantidad total de producto, se consigue un **aumento de velocidad** al haber una **mayor concentración de reactivo**.
+
+**Ejemplo**
+
+Para la reacción en fase gaseosa $\ce{2 NO (g) + O2 (g) \rightarrow 2 NO2 (g)}$, cuya ecuación de velocidad es $\ce{\textrm{v} = k[NO]^2[O2]}$, razona cómo varía la velocidad de reacción si:
+
+**a)** se duplica la concentración de $\ce{NO}$ manteniendo constante la de $\ce{O2}$;
+
+**b)** se duplica la concentración de $\ce{O2}$;
+
+**c)** se reduce el volumen del recipiente a la mitad a temperatura constante.
+
+**Solución**
+
+a) $\ce{v' = k(2[NO])^2[O2] = 4\,k[NO]^2[O2] = 4v}$: la velocidad se **cuadruplica**.
+
+b) $\ce{v' = k[NO]^2(2[O2]) = 2v}$: la velocidad se **duplica**.
+
+c) Al reducir el volumen a la mitad, todas las concentraciones se duplican (para un gas, $\ce{c = \frac {\ce{n}}{\ce{V}}}$). Entonces $\ce{v' = k(2[NO])^2(2[O2]) = 8v}$: la velocidad se **multiplica por 8**. Aumentar la presión (disminuyendo el volumen) aumenta los choques entre moléculas y, con ello, la velocidad.
 
 ### **Efecto del grado de división de los reactivos** {: .caja-subtitulo}
 
@@ -511,3 +557,21 @@ En la catálisis enzimática **el reactivo**, llamado **sustrato**, **encaja per
 Las **enzimas presentan** una **gran especificidad** tanto respecto a los sustratos como a los productos. Esto es, cada enzima se une a un determinado sustrato y no a otro, a su vez cada enzima da lugar a unos determinados productos.
 
 Las enzimas presentan además una **elevada actividad**.
+
+**Ejemplo**
+
+La descomposición del peróxido de hidrógeno, $\ce{2 H2O2 (aq) \rightarrow 2 H2O (l) + O2 (g)}$, es lenta en condiciones normales, pero se acelera mucho al añadir unas gotas de disolución de $\ce{KI}$ o al añadir $\ce{MnO2 (s)}$.
+
+**a)** Explica qué papel desempeña el $\ce{KI}$ y qué tipo de catálisis representa.
+
+**b)** Explica qué papel desempeña el $\ce{MnO2}$ y qué tipo de catálisis representa.
+
+**c)** Razona si el catalizador modifica el valor de $\Delta H$ de la reacción o la posición del equilibrio.
+
+**Solución**
+
+a) El $\ce{KI}$ actúa como **catalizador homogéneo**, pues está disuelto en la misma fase (disolución acuosa) que el reactivo $\ce{H2O2}$. Proporciona un mecanismo alternativo con menor energía de activación.
+
+b) El $\ce{MnO2}$ es un sólido y los reactivos están en disolución: actúa como **catalizador heterogéneo**. Las moléculas de $\ce{H2O2}$ se adsorben en los puntos activos de su superficie, se debilitan los enlaces y se facilita la reacción; luego los productos se desorben y el catalizador queda libre.
+
+c) El catalizador **no altera** ni $\Delta H$ ni la energía libre, por lo que **no modifica el equilibrio químico**; solo disminuye la energía de activación y, con ello, el tiempo necesario para alcanzar ese equilibrio. Tampoco se consume de forma permanente en la reacción.
