@@ -482,9 +482,9 @@ Para la reacción en fase gaseosa $\ce{2 NO (g) + O2 (g) \rightarrow 2 NO2 (g)}$
 
 **Solución**
 
-a) $\ce{v' = k(2[NO])^2[O2] = 4\,k[NO]^2[O2] = 4v}$: la velocidad se **cuadruplica**.
+a) La nueva ecuación de velocidad pasaría a ser: $\ce{v' = k(2[NO])^2[O2] = 4\,k[NO]^2[O2] = 4v}$: la velocidad se **cuadruplica**.
 
-b) $\ce{v' = k[NO]^2(2[O2]) = 2v}$: la velocidad se **duplica**.
+b) En este caso la nueva ecuación de velocidad sería: $\ce{v' = k[NO]^2(2[O2]) = 2 k[NO]^2[O2] = 2v}$: la velocidad se **duplica**.
 
 c) Al reducir el volumen a la mitad, todas las concentraciones se duplican (para un gas, $\ce{c = \frac {\ce{n}}{\ce{V}}}$). Entonces $\ce{v' = k(2[NO])^2(2[O2]) = 8v}$: la velocidad se **multiplica por 8**. Aumentar la presión (disminuyendo el volumen) aumenta los choques entre moléculas y, con ello, la velocidad.
 
@@ -516,7 +516,7 @@ a) Al pulverizar aumenta la **superficie de contacto** entre el sólido y el ác
 
 b) Al duplicar $[\ce{HCl}]$ aumentan los choques eficaces entre el ácido y la superficie del sólido, por lo que la velocidad **aumenta**.
 
-c) Al elevar la temperatura aumenta la fracción de moléculas con energía superior a $E_a$, por lo que la velocidad **aumenta** (ecuación de Arrhenius).
+c) Al elevar la temperatura aumenta la fracción de moléculas con energía superior a $\ce{E_a}$, por lo que la velocidad **aumenta** (ecuación de Arrhenius).
 
 ### **Catálisis** {: .caja-subtitulo}
 
@@ -526,7 +526,7 @@ Aunque **el catalizador no se consume en la reacción** tiene un papel activo en
 
 ![...](imagenes/tema05/cq8.png){style="display: block; margin: 0 auto; width: 60%; height: auto; border: 1px solid #333;"}
 
-- **Catálisis homogénea**
+### **Catálisis homogénea** {: .caja-subtitulo2 }
 
 Cuando un **catalizador** se encuentra en la** misma fase que los reactivos**, se habla de **catálisis homogénea**.
 
@@ -536,7 +536,7 @@ $$\ce{H2O2 (aq) \rightarrow H2O (l) + 1/2 O2 (g)}$$
 
 Es necesario indicar que **un catalizador disminuye la energía de activación** también de la reacción inversa, pero no alteran en absoluto los valores de la entalpía y energía libre de la reacción. Por tanto **no altera el equilibrio químico**, tan **sólo disminuye el tiempo en alcanzar ese equilibrio**.
 
-- **Catálisis heterogénea**
+### **Catálisis heterogénea** {: .caja-subtitulo2 }
 
 En muchos procesos, sobre todo industriales, el **catalizador** se encuentra en una **fase distinta a la de los reactivos**. Se habla entonces de **catálisis heterogénea**.
 
@@ -548,7 +548,25 @@ Los catalizadores heterogéneos pueden ser metales de transición finamente divi
 
 Ciertas sustancias, llamadas **venenos**, **interfieren** e **inutilizan los catalizadores**, bastando pequeñas cantidades de veneno para que el **catalizador pierda su efectividad**.
 
-- **Catálisis enzimática**
+**Ejemplo**
+
+La descomposición del peróxido de hidrógeno, $\ce{2 H2O2 (aq) \rightarrow 2 H2O (l) + O2 (g)}$, es lenta en condiciones normales, pero se acelera mucho al añadir unas gotas de disolución de $\ce{KI}$ o al añadir $\ce{MnO2 (s)}$.
+
+**a)** Explica qué papel desempeña el $\ce{KI}$ y qué tipo de catálisis representa.
+
+**b)** Explica qué papel desempeña el $\ce{MnO2}$ y qué tipo de catálisis representa.
+
+**c)** Razona si el catalizador modifica el valor de $\ce{\Delta H}$ de la reacción o la posición del equilibrio.
+
+**Solución**
+
+a) El $\ce{KI}$ actúa como **catalizador homogéneo**, pues está disuelto en la misma fase (disolución acuosa) que el reactivo $\ce{H2O2}$. Proporciona un mecanismo alternativo con menor energía de activación.
+
+b) El $\ce{MnO2}$ es un sólido y los reactivos están en disolución: actúa como **catalizador heterogéneo**. Las moléculas de $\ce{H2O2}$ se adsorben en los puntos activos de su superficie, se debilitan los enlaces y se facilita la reacción; luego los productos se desorben y el catalizador queda libre.
+
+c) El catalizador **no altera** ni $\ce{\Delta H}$ ni la energía libre, por lo que **no modifica el equilibrio químico**; solo disminuye la energía de activación y, con ello, el tiempo necesario para alcanzar ese equilibrio. Tampoco se consume de forma permanente en la reacción.
+
+### **Catálisis enzimática** {: .caja-subtitulo2 }
 
 Las **reacciones bioquímicas** están **catalizados** por sustancias denominadas **enzimas**. Las enzimas son proteínas de elevado peso molecular y con una conformación determinada.
 
@@ -558,20 +576,3 @@ Las **enzimas presentan** una **gran especificidad** tanto respecto a los sustra
 
 Las enzimas presentan además una **elevada actividad**.
 
-**Ejemplo**
-
-La descomposición del peróxido de hidrógeno, $\ce{2 H2O2 (aq) \rightarrow 2 H2O (l) + O2 (g)}$, es lenta en condiciones normales, pero se acelera mucho al añadir unas gotas de disolución de $\ce{KI}$ o al añadir $\ce{MnO2 (s)}$.
-
-**a)** Explica qué papel desempeña el $\ce{KI}$ y qué tipo de catálisis representa.
-
-**b)** Explica qué papel desempeña el $\ce{MnO2}$ y qué tipo de catálisis representa.
-
-**c)** Razona si el catalizador modifica el valor de $\Delta H$ de la reacción o la posición del equilibrio.
-
-**Solución**
-
-a) El $\ce{KI}$ actúa como **catalizador homogéneo**, pues está disuelto en la misma fase (disolución acuosa) que el reactivo $\ce{H2O2}$. Proporciona un mecanismo alternativo con menor energía de activación.
-
-b) El $\ce{MnO2}$ es un sólido y los reactivos están en disolución: actúa como **catalizador heterogéneo**. Las moléculas de $\ce{H2O2}$ se adsorben en los puntos activos de su superficie, se debilitan los enlaces y se facilita la reacción; luego los productos se desorben y el catalizador queda libre.
-
-c) El catalizador **no altera** ni $\Delta H$ ni la energía libre, por lo que **no modifica el equilibrio químico**; solo disminuye la energía de activación y, con ello, el tiempo necesario para alcanzar ese equilibrio. Tampoco se consume de forma permanente en la reacción.
