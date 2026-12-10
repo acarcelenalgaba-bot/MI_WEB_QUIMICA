@@ -14,11 +14,60 @@ En este tema estudiaremos la velocidad en la que ocurren las reacciones, los fac
 
 En una reacción química los reactivos desaparecen progresivamente en el transcurso de la reacción, mientras que los productos aparecen. La velocidad de reacción permite medir cómo varían las cantidades de reactivos y productos a lo largo del tiempo.
 
-Utilizando la concentración como medida de la cantidad de sustancia se define la velocidad de reacción como la variación de concentración de reactivo o producto por unidad de tiempo.
+Utilizando la concentración como medida de la cantidad de sustancia se define la **velocidad de reacción** como la variación de concentración de reactivo o producto por unidad de tiempo.
+
+Consideremos la siguiente reacción química para la que se han obtenido datos de concentración de las diversas especies a intervalos de 1 min:
+
+$$\ce{N2 (g) + 3 H2 (g) \rightarrow 2 NH3 (g)}$$
+
+
+|t (s)| [$\ce{N2}$]|[$\ce{H2}$]|[$\ce{NH3}$]|
+|:---:|:---:|:---:|:---:|
+|0 | 0,50 | 0,50 | 0,00 |
+|60 | 0,40 | 0,20 | 0,20 |
+
+Calcularíamos las velocidades de las diferentes especies de la siguiente manera:
+
+$\ce{v_{N_2} = \dfrac {\ce{\Delta [N2]}}{\ce{\Delta t}} = \dfrac {\ce{(0,40 - 0,50) mol*L^{-1}}}{\ce{60 s}} = - 1,67*10^{-3} mol*L^{-1}*s^{-1}}$
+
+$\ce{v_{H_2} = \dfrac {\ce{\Delta [H2]}}{\ce{\Delta t}} = \dfrac {\ce{(0,20 - 0,50) mol*L^{-1}}}{\ce{60 s}} = - 5,00*10^{-3} mol*L^{-1}*s^{-1}}$
+
+$\ce{v_{NH_3} = \dfrac {\ce{\Delta [NH3]}}{\ce{\Delta t}} = \dfrac {\ce{(0,20 - 0,00) mol*L^{-1}}}{\ce{60 s}} = 3,33*10^{-3} mol*L^{-1}*s^{-1}}$
+
+Observamos que:
+
+- La velocidad es negativa para los reactivos (desaparecen) y positiva para los productos (se forman).
+
+- Su valor es diferente para cada una de las especies, ya que la estequiometria de la reacción determina que un mol de nitrógeno reacciona con tres de hidrógeno y se forman dos de amoniaco.
+
+- Se ha obtenido una velocidad media en el intervalo de tiempo considerado (60 s), pero la
+concentración de las sustancias varía con el tiempo y lo más corriente es que la velocidad sea también variable con el tiempo.
+
+Por ello, a la hora de expresar la velocidad de una reacción química, se adoptan los siguientes convenios:
+
+- La **velocidad es siempre positiva** en Química. Por tanto, si se calcula a partir de datos de los reactivos se afecta de un signo negativo, y positivo si los datos se refieren a los productos
+
+$\ce{\hspace{3cm} v_A = \pm \dfrac {\ce{\Delta [A]}}{\ce{\Delta t}} \hspace{1cm}}$ ($-$ en reactivos, $+$ en productos)
+
+- Se **divide por el coeficiente estequiométrico de la reacción ajustada** para garantizar que su valor sea el mismo, con independencia de cuál sea la especie química utilizada para su determinación.
+
+$\ce{\hspace{3cm} v_A = \pm \dfrac {\ce{1}}{\ce{\nu}} * \dfrac {\ce{\Delta [A]}}{\ce{\Delta t}} \hspace{1cm}}$ ($\nu$ coeficiente del compuesto)
+
+- Se define la **velocidad en un instante** como la derivada, con signo positivo, de la concentración respecto del tiempo dividida por su coeficiente estequiométrico.
+
+$\ce{\hspace{3cm} v_A = \pm \dfrac {\ce{1}}{\ce{\nu}} lim_{\Delta t \rightarrow 0} \left( \dfrac {\ce{\Delta [A]}}{\ce{\Delta t}} \right) = \pm \dfrac {\ce{1}}{\ce{\nu}} * \dfrac {\ce{d [A]}}{\ce{d t}} \hspace{1cm}}$ ($\nu$ coeficiente del compuesto)
+
+Para nuestra reacción ejemplo la **velocidad de reacción instantánea** quedaría:
+
+$\ce{\hspace{3cm} v_{N_2} = - \dfrac {\ce{d [N2]}}{\ce{d t}} = - (- 1,67*10^{-3} mol*L^{-1}*s^{-1}) = 1,67*10^{-3} mol*L^{-1}*s^{-1} \hspace{1cm}}$
+
+$\ce{\hspace{3cm} v_{H_2} = - \dfrac {\ce{1}}{\ce{3}} *  \dfrac {\ce{d [H2]}}{\ce{d t}} = - \left( \dfrac {\ce{- 5,00*10^{-3} mol*L^{-1}*s^{-1}}}{\ce{3}} \right) = 1,67*10^{-3} mol*L^{-1}*s^{-1} \hspace{1cm}}$
+
+$\ce{\hspace{3cm} v_{NH_3} = \dfrac {\ce{1}}{\ce{2}} * \dfrac {\ce{d [NH3]}}{\ce{d t}} = \dfrac {\ce{3,33*10^{-3} mol*L^{-1}*s^{-1}}}{\ce{2}} = 1,67*10^{-3} mol*L^{-1}*s^{-1} \hspace{1cm}}$
 
 Para una reacción genérica expresada por: $\ce{\quad \quad \text{a A + b B} \rightarrow \text{c C + d D}}$
 
-definimos la **velocidad de reacción** como:
+Definida de esta manera, y dado el ajuste de la reacción, la velocidades dependen del coeficiente estequiométrico, pudiendo afirmarse:
 
 <div class="arithmatex-box" style="
     width: fit-content;
@@ -29,16 +78,8 @@ definimos la **velocidad de reacción** como:
     border-radius: 6px; 
     box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
 ">
-$$\ce{\textrm{v}_A = - \dfrac {\ce{d[A]}}{\ce{dt}}} \hspace{1.5cm} \ce{\textrm{v}_B = - \dfrac {\ce{d[B]}}{\ce{dt}}}$$
+$$\ce{\textrm{v} = - \dfrac {\ce{1}}{\ce{a}} * \dfrac {\ce{d[A]}}{\ce{dt}} = - \dfrac {\ce{1}}{\ce{b}} * \dfrac {\ce{d[B]}}{\ce{dt}} =  \dfrac {\ce{1}}{\ce{c}} * \dfrac {\ce{d[C]}}{\ce{dt}} = \dfrac {\ce{1}}{\ce{d}} * \dfrac {\ce{d[D]}}{\ce{dt}}}$$
 </div>
-
-Puesto que los reactivos desaparecen será negativa y por tanto la definición implica un valor positivo de la velocidad de reacción.
-
-En las curvas de la figura se observa cómo la pendiente de la recta tangente a la curva correspondiente al reactivo A es negativa, mientras la pendiente de la curva del producto C es positiva.
-
-![...](imagenes/tema05/cq1.png){style="display: block; margin: 0 auto; width: 90%; height: auto; border: 1px solid #333;"}
-
-La velocidad de una reacción en un instante dado es igual a la pendiente de la recta tangente a la curva concentración-tiempo, en el punto correspondiente a ese instante.
 
 En el S.I. las **unidades** de la **velocidad de reacción** son 
 
@@ -52,21 +93,7 @@ En el S.I. las **unidades** de la **velocidad de reacción** son
     border-radius: 6px; 
     box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
 ">
-$$\ce{mol * l^{-1} * s^{-1}}$$
-</div>
-
-Definida de esta manera, y dado el ajuste de la reacción, se hace evidente que estas velocidades no son iguales, dado que dependen del coeficiente estequiométrico, pudiendo afirmarse:
-
-<div class="arithmatex-box" style="
-    width: fit-content;
-    margin: 20px auto;
-    background-color: #f0f7ff; 
-    border: 1px solid #0056b3;
-    padding: 0px 10px; 
-    border-radius: 6px; 
-    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
-">
-$$\ce{\textrm{v} = - \dfrac {\ce{1}}{\ce{a}} * \dfrac {\ce{d[A]}}{\ce{dt}} = - \dfrac {\ce{1}}{\ce{b}} * \dfrac {\ce{d[B]}}{\ce{dt}} =  \dfrac {\ce{1}}{\ce{c}} * \dfrac {\ce{d[C]}}{\ce{dt}} = \dfrac {\ce{1}}{\ce{d}} * \dfrac {\ce{d[D]}}{\ce{dt}}}$$
+$$\ce{mol * L^{-1} * s^{-1}}$$
 </div>
 
 **Ejemplo**
