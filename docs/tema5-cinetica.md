@@ -116,7 +116,7 @@ $$\ce{v_{O_2} = \dfrac{1}{2}\,v_{N_2O_5} = 1,0*10^{-3}\ mol* L^{-1}* s^{-1}}$$
 
 Y la velocidad de reacción única (dividiendo por los coeficientes):
 
-$\ce{\hspace{1cm} \textrm{v} = -\dfrac{1}{2}\dfrac{\ce{\Delta[N2O5]}}{\ce{\Delta t}} = \dfrac{\ce{\Delta[O2]}}{\ce{\Delta t}} = 1,0*10^{-3}\ mol* L^{-1}* s^{-1}}$$
+$\ce{\hspace{1cm} \textrm{v} = -\dfrac{1}{2}\dfrac{\ce{\Delta[N2O5]}}{\ce{\Delta t}} = \dfrac{\ce{\Delta[O2]}}{\ce{\Delta t}} = 1,0*10^{-3}\ mol* L^{-1}* s^{-1}}$
 
 ### **Ecuación de velocidad** {: .caja-subtitulo}
 
