@@ -69,6 +69,12 @@ Si **$\ce{K \approx 1}$**: En el equilibrio, las concentraciones de reactivos y 
 
 Si **$\ce{K}$ es muy pequeña**: La reacción está muy desplazada hacia los reactivos. **Apenas se forman productos**.
 
+**Ejemplos**:
+
+- **$\ce{K}$ muy grande**: $\ce{2 H2 (g) + O2 (g) \leftrightarrows 2 H2O (g)}$ tiene una $\ce{Kc = 2,4 \cdot 10^{47}}$ a 500 K. Al ser un valor gigantesco, en el equilibrio prácticamente todo el hidrógeno y el oxígeno se han convertido en agua.
+- **$\ce{K \approx 1}$**: $\ce{N2O4 (g) \leftrightarrows 2 NO2 (g)}$ tiene una $\ce{Kc = 0,21}$ a 100 $^{\circ}$C. En el equilibrio coexisten cantidades apreciables y comparables tanto del reactivo ($\ce{N2O4}$) como del producto ($\ce{NO2}$).
+- **$\ce{K}$ muy pequeña**: $\ce{N2 (g) + O2 (g) \leftrightarrows 2 NO (g)}$ tiene una $\ce{Kc = 4,1 \cdot 10^{-31}}$ a 25 $^{\circ}$C. Por suerte para nosotros, a temperatura ambiente el nitrógeno y el oxígeno del aire apenas reaccionan para formar monóxido de nitrógeno (un gas tóxico).
+
 ![...](imagenes/tema06/eq3.png){style="display: block; margin: 0 auto; width: 90%; height: auto; border: 1px solid #333;"}
 
 ### **Características de $\ce{Kc}$** {: .caja-subtitulo}
@@ -331,6 +337,18 @@ La **presión parcial de un gas** se puede expresar como el producto de su fracc
 $$\ce{p_i = \chi_i \cdot P_T}$$
 </div>
 
+**Ejemplo**: 
+
+En un recipiente cerrado tenemos una mezcla de 2 moles de $\ce{N2}$ y 3 moles de $\ce{O2}$ a una presión total de 10 atm. Calcule la presión parcial de cada gas.
+
+- **Moles totales**: $\quad \quad \ce{n_T = 2 + 3 = 5\ mol}$
+  
+- **Fracciones molares**: $\quad \quad \ce{\chi_{N_2} = \dfrac{\ce{n_{N_2}}}{\ce{n_T}}  = \dfrac{2}{5} = 0,4 \quad \quad \quad \quad \chi_{O_2} = \dfrac{\ce{n_{O_2}}}{\ce{n_T}}  = \dfrac{3}{5} = 0,6}$
+
+- **Presiones parciales**: $\quad \quad \ce{p_{N_2} = \chi_{N_2} * P_T = 0,4 \cdot 10\ atm = 4\ atm \quad \quad \quad \quad p_{O_2} = \chi_{O_2} * P_T = 0,6 \cdot 10\ atm = 6\ atm}$
+
+**Comprobación: $\ce{P_T = 4\ atm + 6\ atm = 10\ atm}$**
+
 ### **Constante de equilibrio en función de las presiones parciales ($\ce{\textbf{Kp}}$)** {: .caja-subtitulo}
 
 En las reacciones en las que intervengan únicamente gases es más cómodo medir presiones que concentraciones, por eso se define la **constante de equilibrio** $\ce{Kp}$ en función de las **presiones parciales**:
@@ -350,8 +368,15 @@ $$\ce{\textrm{a} A (g) + \textrm{b} B (g) \leftrightarrows \textrm{c} C (g) + \t
 $$\ce{Kp = \dfrac {\ce{p_C^c \cdot p_D^d}}{\ce{ p_A^a \cdot p_B^b}} }$$
 </div>
 
-
 donde, $\ce{p_A}$ = presión parcial del componente A; $\ce{p_B}$ = presión parcial del componente B; $\ce{p_C}$ = presión parcial del componente C; $\ce{p_D}$ = presión parcial del componente D
+
+**Nota:** Al igual que ocurría con $\ce{Kc}$, en la expresión de $\ce{Kp}$ tampoco se incluyen los sólidos ni los líquidos puros, solo las sustancias en estado gaseoso.
+
+**Ejemplo**:
+
+Para la síntesis del amoníaco: $\ce{N2 (g) + 3 H2 (g) \leftrightarrows 2 NH3 (g)}$, si en el equilibrio a 400 $^{\circ}$C las presiones parciales son $\ce{p_{N_2} = 2\ atm}$, $\ce{p_{H_2} = 6\ atm}$ y $\ce{p_{NH_3} = 3\ atm}$, el valor de $\ce{Kp}$ será:
+
+$$\ce{Kp = \dfrac{\ce{p_{NH_3}^2}}{\ce{p_{N_2} \cdot p_{H_2}^3}} = \dfrac{3^2}{2 \cdot 6^3} = \dfrac{9}{432} = 0,021}$$
 
 ### **Relación entre $\ce{Kp}$ y $\ce{Kc}$** {: .caja-subtitulo}
 
@@ -523,6 +548,37 @@ Multiplicando el cociente por 100 obtendríamos el grado de disociación en porc
 
 Hay que avisar que en este contexto, “disociación” puede no coincidir exactamente con una separación en dos partes de una sustancia, sino que en general, se refiere al grado de reacción.
 
+**Ejemplo**:
+
+En un recipiente de 2 L se introducen 0,5 moles de $\ce{PCl5}$ (g) y se calienta a 250 $^{\circ}$C, estableciéndose el equilibrio $\ce{PCl5 (g) \leftrightarrows PCl3 (g) + Cl2 (g)}$. Si el grado de disociación del $\ce{PCl5}$ es del 40 %, calcule el valor de $\ce{Kc}$.
+
+**Solución**:
+
+Los moles que se disocian son: $\ce{x = n_0 \cdot \alpha \ = 0,5\ mol \cdot 0,40 = 0,20\ mol}$.
+
+$$
+\begin{array}{|l|c|c|c|}
+\hline
+\ce{Moles} & \ce{PCl5} & \ce{PCl3} & \ce{Cl2} \\ 
+\hline
+\ce{Iniciales} & \ce{0,50} & \ce{0} & \ce{0} \\ 
+\hline
+\ce{Reaccionan/se forman} & \ce{- 0,20} & \ce{+ 0,20} & \ce{+ 0,20} \\ 
+\hline
+\ce{Equilibrio} & \ce{0,30} & \ce{0,20} & \ce{0,20} \\
+\hline
+\end{array}
+$$
+
+Dividiendo los moles en el equilibrio entre el volumen del recipiente (2 L), obtenemos las concentraciones:
+
+$$\ce{[PCl5] = \dfrac{\ce{0,30}}{\ce{2}} = 0,15\ M \quad ; \quad [PCl3] = \dfrac{\ce{0,20}}{\ce{2}} = 0,10\ M \quad ; \quad [Cl2] = \dfrac{\ce{0,20}}{\ce{2}} = 0,10\ M}$$
+
+Sustituyendo en la expresión de la constante de equilibrio:
+
+$$\ce{Kc = \dfrac{\ce{[PCl3] * [Cl2]}}{\ce{[PCl5]}} = \dfrac{\ce{0,10 \cdot 0,10}}{\ce{0,15}} = 0,067}$$
+
+
 ## **3. Factores que influyen en el equilibrio. Principio de Le Chatelier**
 
 Una vez establecido el equilibrio en un sistema, éste **se puede ver alterado** debido a la influencia de condiciones externas, entonces el **sistema evolucionará para volver a restablecer el equilibrio**.
@@ -611,6 +667,13 @@ Aunque no es de este tema, recordad sin embargo que la **solubilidad de los gase
 
 ![...](imagenes/tema06/eq7.png){style="display: block; margin: 0 auto; width: 50%; height: auto; border: 1px solid #333;"}
 
+
+**Ejemplo**: 
+
+- **Sólidos**: Es más fácil disolver azúcar en un vaso de leche caliente que en uno de leche fría, porque al aumentar la temperatura aumenta su solubilidad.
+
+- **Gases**: Un refresco con gas pierde sus burbujas (se escapa el $\ce{CO2}$ disuelto) mucho más rápido si lo dejamos al sol que si lo guardamos frío en la nevera, ya que al subir la temperatura disminuye la solubilidad de los gases.
+  
 ### **Espontaneidad de las disoluciones** {: .caja-subtitulo}
 
 Recordemos que un proceso es espontáneo si la energía libre de Gibbs, $\ce{\Delta G}$, de valor $\ce{\Delta G = \Delta H - T \cdot \Delta S}$ es negativa.
