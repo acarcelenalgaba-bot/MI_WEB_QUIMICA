@@ -20,7 +20,7 @@ En la tabla que se facilita a continuación se observa la variación con el tiem
 
 En la tabla se puede observar:
 
-• Que la **concentración** de $\ce{N2O4}$ **disminuye con el tiempo **(cada vez más lentamente)
+• Que la **concentración** de $\ce{N2O4}$ **disminuye con el tiempo**(cada vez más lentamente)
 
 • Que la **concentración** de $\ce{NO2}$ **aumenta con el tiempo** (cada vez más lentamente)
 
@@ -110,7 +110,7 @@ $$
 \quad \ce{Kc_2 = \dfrac{1}{\ce{Kc_1}}}
 $$
 
-- Si **multiplicamos** una ecuación química por un número, **n**, la constante de equilibrio de la nueva reacción es igual a la de la antigua **elevada a la n-esima potencia**.
+- Si **multiplicamos** una ecuación química por un número, **n**, la constante de equilibrio de la nueva reacción es igual a la de la antigua **elevada a la n-ésima potencia**.
 
 **Ejemplo**:
 
@@ -145,9 +145,9 @@ $$
 
 $$
 \begin{aligned}
-\ce{H2 (g) + I2 (g) \leftrightarrows 2 HI (g) } \quad & \quad \ce{Kc = \dfrac{\ce{[I2]^2}}{\ce{[H2] \cdot [I2]}} } & \ce{No tiene unidades} \\
+\ce{H2 (g) + I2 (g) \leftrightarrows 2 HI (g) } \quad & \quad \ce{Kc = \dfrac{\ce{[HI]^2}}{\ce{[H2] \cdot [I2]}} } & \ce{No tiene unidades} \\
 \\
-\ce{ N2 (g) + 3 H2 (g) \leftrightarrows 2 NH3 (g) } \quad & \quad \ce{Kc = \dfrac{\ce{[NH3]^2}}{\ce{[N2] \cdot [H2]^2}} } & \ce{Unidades de Kc = \left(\frac {mol}{L}\right)^{-2} }\\
+\ce{ N2 (g) + 3 H2 (g) \leftrightarrows 2 NH3 (g) } \quad & \quad \ce{Kc = \dfrac{\ce{[NH3]^2}}{\ce{[N2] \cdot [H2]^3}} } & \ce{Unidades de Kc = \left(\frac {mol}{L}\right)^{-2} }\\
 \end{aligned}
 $$
 
@@ -216,7 +216,7 @@ $$
 \hline
 \ce{Iniciales} & \ce{0,15} & \ce{0,15} & \ce{0,15} \\ 
 \hline
-\ce{Reaccionan/se forman} & \ce{x} & \ce{x} & \ce{2 \cdot x} \\ 
+\ce{Reaccionan/se forman} & \ce{- x} & \ce{- x} & \ce{+ 2 \cdot x} \\ 
 \hline
 \ce{Equilibrio} & \ce{0,15 - x} & \ce{0,15 - x} & \ce{0,15 + 2 \cdot x} \\
 \hline
@@ -229,7 +229,7 @@ $\ce{[HI] = \dfrac {\ce{0,15 + 2x  mol}}{\ce{3,5  L}} \quad \quad [H2] = [I2] = 
 
 $\ce{K_C = \dfrac {\ce{[HI]^2}}{\ce{[H2]*[I2]}}  = \dfrac {\ce{\left(\dfrac {n_{HI}}{V}\right)^2}}{\ce{\left(\dfrac {n_{H_2}}{V}\right) \cdot \left(\dfrac {n_{I_2}}{V}\right)}} = \dfrac {\ce{ \left( \dfrac {\ce{0,15 + 2x  mol}}{\ce{3,5  L}} \right)^2 }}{\ce{\left( \dfrac {\ce{0,15 - x mol}}{\ce{3,5  L}} \right)^2}}  \quad \quad  50,2 = \dfrac {\ce{(0,15 + 2x)^2}}{\ce{(0,15 - x)^2}}  }$ 
 
-Aplicamos raiz cuadrada en ambos términos:
+Aplicamos raíz cuadrada en ambos términos:
 
 $\ce{\sqrt{50,2} = \dfrac {\ce{0,15 + 2x}}{\ce{0,15 - x}} \quad \quad \longrightarrow  \quad \quad x = 0,10  mol }$ 
 
@@ -257,7 +257,7 @@ Si suponemos comportamiento ideal la presión total de la mezcla será:
 
 $\ce{ P = \dfrac {\ce{n_{Tot} \cdot R \cdot T}}{\ce{V}} = \dfrac {\ce{0,60  mol \cdot 0,082 atm \cdot L \cdot mol^{-1} \cdot K^{-1} \cdot 673 K}}{\ce{2 L}} = 16,56 atm}$
 
-En el enunciado se indica que la presión total de la mezcla es de 20 atm. El **sistema no está**, por tanto, en **equilibrio**. Evolucionará hacia él, aumentando la presión, lo que se consigue aumentando el número de moles gaseosos, luego la reacción tenderá a consumir amoniaco y dar nitrógeno e hidrógeno.
+En el enunciado se indica que la presión total de la mezcla es de 20 atm. El **sistema no está**, por tanto, en **equilibrio**. Evolucionará hacia él, aumentando la presión, lo que se consigue aumentando el número de moles gaseosos, luego la reacción tenderá a consumir amoniaco y producir nitrógeno e hidrógeno.
 
 b) 
 
@@ -274,7 +274,7 @@ $$
 \hline
 \ce{Reaccionan/se forman} & \ce{2 \cdot x} & \ce{x} & \ce{3 \cdot x} \\ 
 \hline
-\ce{Equilibrio} & \ce{0,20 - 2 \cdot x} & \ce{0,10 - x} & \ce{0,30 + 3 \cdot x} \\
+\ce{Equilibrio} & \ce{0,20 - 2 \cdot x} & \ce{0,10 + x} & \ce{0,30 + 3 \cdot x} \\
 \hline
 \end{array}
 $$
@@ -287,9 +287,13 @@ $\ce{P \cdot V = n_T \cdot R \cdot T  \quad \longrightarrow \quad  n_T = \dfrac 
 
 Por tanto: $\ce{\quad 2 \cdot x + 0,60 = 0,723 \quad \quad x = 0,062 mol}$. Para el equilibrio:
 
-$\ce{[NH3] = \dfrac {\ce{0,20 - 2 \cdot (0,062)  mol}}{\ce{2,0  L}} \quad {;} \quad [N2] = \dfrac {\ce{0,10 + 0,062  mol}}{\ce{2,0  L}} \quad {;} \quad [H2] = \dfrac {\ce{0,30 + 3 \cdot (0,062)  mol}}{\ce{2,0  L}} }$
+$\ce{[NH3] = \dfrac {\ce{0,20 - 2 \cdot (0,062)  mol}}{\ce{2,0  L}} = 0,038 M \quad {;} \quad [N2] = \dfrac {\ce{0,10 + 0,062  mol}}{\ce{2,0  L}}  = 0,081 M }$
 
- $\ce{K_{C} = \dfrac {\ce{[NH3]^2}}{\ce{[N2] \cdot [H2]^3}} = \dfrac {\ce{(0,038)^2 \cdot (mol \cdot L^{-1})^2 }}{\ce{(0,081) (mol \cdot L^{-1}) \cdot (0,24)^3 (mol \cdot L^{-1})^3}} = 1,29 }$
+$\ce{[H2] = \dfrac {\ce{0,30 + 3 \cdot (0,062)  mol}}{\ce{2,0  L}}  = 0,24 M  }$
+
+Sustituyendo en la ecuación de equilibrio: 
+
+$\ce{K_{C} = \dfrac {\ce{[N2] \cdot [H2]^3}}{\ce{[NH3]^2}} = \dfrac {\ce{(0,081)  \cdot (0,24)^3 }}{\ce{(0,038)^2 }} = 0,77 }$
 
 ### **Ley de las presiones parciales** {: .caja-subtitulo}
 
@@ -361,7 +365,7 @@ $$\ce{p_A = c_A \cdot R \cdot T = [A] \cdot R \cdot T \hspace{1.5cm} [A] = conce
 
 Por tanto:
 
-$$\ce{K_P = \dfrac {\ce{[P_C]^c \cdot [P_D]^d}}{\ce{[P_A]^a \cdot [P_B]^b}} = \dfrac {\ce{[C]^c \cdot [D]^d}}{\ce{[A]^a \cdot [B]^b}} \cdot \dfrac {\ce{(RT)^c \cdot (RT)^d}}{\ce{(RT)^a \cdot (RT)^b}} = \dfrac {\ce{[C]^c \cdot [D]^d}}{\ce{[A]^a \cdot [B]^b}} \cdot (RT)^{(c+d)-(a+b)} }$$
+$$\ce{K_P = \dfrac {\ce{P_C^c \cdot P_D^d}}{\ce{P_A^a \cdot P_B^b}} = \dfrac {\ce{[C]^c \cdot [D]^d}}{\ce{[A]^a \cdot [B]^b}} \cdot \dfrac {\ce{(RT)^c \cdot (RT)^d}}{\ce{(RT)^a \cdot (RT)^b}} = \dfrac {\ce{[C]^c \cdot [D]^d}}{\ce{[A]^a \cdot [B]^b}} \cdot (RT)^{(c+d)-(a+b)} }$$
 
 <div class="arithmatex-box" style="
     width: fit-content;
@@ -498,7 +502,7 @@ $\ce{Kc = \dfrac {\ce{0,163}}{\ce{(0,082 \cdot 668)^{-1}}} = \boxed{\ce{8,87}} }
 
 ### **Relación entre $\ce{\textbf{Kc}}$ y el grado de disociación** {: .caja-subtitulo}
 
-Una de las aplicaciones importantes de $\ce{Kc}$ es el cálculo del rendimiento de una reacción quimica, es decir, el grado de desplazamiento hacia los productos. Obviamente, cuanto mayor sea $\ce{Kc}$, mayor será ese desplazamiento hacia los productos.
+Una de las aplicaciones importantes de $\ce{Kc}$ es el cálculo del rendimiento de una reacción química, es decir, el grado de desplazamiento hacia los productos. Obviamente, cuanto mayor sea $\ce{Kc}$, mayor será ese desplazamiento hacia los productos.
 
 Se define **grado de disociación**, en tanto por uno, de un proceso químico, al cociente entre el número de moles disociados dividido entre el número total de moles iniciales:
 
@@ -585,11 +589,11 @@ Las **reacciones de precipitación** son aquellas que tienen lugar entre **iones
 
 $$\ce{PbI2 (s) \leftrightarrows  Pb^{2+} (ac) + 2 I^- (ac)}$$
 
-Como ocurre en todos los equilibrios, aparentemente no ocurre nada, pues las cantidades sólidas y en disolución no varían, pero se trara de un proceso dinámico, en el que constantemente está disolviéndose sólido y precipitando éste. Para comprender mejor estos procesos debemos repasar el concepto de solubilidad.
+Como ocurre en todos los equilibrios, aparentemente no ocurre nada, pues las cantidades sólidas y en disolución no varían, pero se trata de un proceso dinámico, en el que constantemente está disolviéndose sólido y precipitando éste. Para comprender mejor estos procesos debemos repasar el concepto de solubilidad.
 
 ### **4.1. Solubilidad** {: .caja-subtitulo}
 
-Cuando echamos una pequeña cantidad de sólido al agua, si éste se disuelve decimos que tenemos una **disolución diluída**. Si seguimos añadiendo más sólido y se sigue disolviendo, la disolución se vuelve **concentrada**. Llega un momento en que ya no se puede disolver más sólido aunque sigamos añadiendo. Decimos que la disolución se ha **saturado**.
+Cuando echamos una pequeña cantidad de sólido al agua, si éste se disuelve decimos que tenemos una **disolución diluida**. Si seguimos añadiendo más sólido y se sigue disolviendo, la disolución se vuelve **concentrada**. Llega un momento en que ya no se puede disolver más sólido aunque sigamos añadiendo. Decimos que la disolución se ha **saturado**.
 
 ![...](imagenes/tema06/eq6.png){style="display: block; margin: 0 auto; width: 50%; height: auto; border: 1px solid #333;"}
 
@@ -601,7 +605,7 @@ Podemos hablar de sustancias solubles e insolubles, pero es relativo, aunque sea
 
 El aumento de temperatura proporciona una energía al cristal que favorece las vibraciones de los iones y resulta más sencillo al disolvente vencer las fuerzas que los mantiene unidos.
 
-En la **mayoría de los compuestos** el **aumento de la temperatura **conlleva un **aumento en la solubilidad**, pero de muy diferente manera en unos y otros.
+En la **mayoría de los compuestos** el **aumento de la temperatura** conlleva un **aumento en la solubilidad**, pero de muy diferente manera en unos y otros.
 
 Aunque no es de este tema, recordad sin embargo que la **solubilidad de los gases disminuye con la temperatura**.
 
@@ -736,7 +740,7 @@ Luego quedan sin disolver:
 
 $$\ce{(10 - 7,1) mg SrCO3 = 2,9 mg SrCO3}$$
 
-### **4.4. Relacion entre $\boldsymbol{\ce{Kps}}$ y $\boldsymbol{\ce{Q}}$** {: .caja-subtitulo}
+### **4.4. Relación entre $\boldsymbol{\ce{Kps}}$ y $\boldsymbol{\ce{Q}}$** {: .caja-subtitulo}
 
 La constante de solubilidad está relacionada con las concentraciones máximas de los iones en disolución, de tal manera que si definimos (de forma análoga a como se hizo en el tratamiento de la constante de equilibrio) un producto de concentraciones (**producto iónico**) análogo al producto de solubilidad, pero con concentraciones que no sean las correspondientes al equilibrio:
 
@@ -848,10 +852,10 @@ Veamos algunos ejemplos.
 
 **I) Disolución de hidróxidos.**
 
-Los hidróxidos insolubles se disuelven añadiendo ácido, ya que el $\ce{OH-}$ se combina con los iones H3 O+ (catión oxonio) formados a partir de los protones procedentes de la ionización del ácido:
+Los hidróxidos insolubles se disuelven añadiendo ácido, ya que el $\ce{OH-}$ se combina con los iones $\ce{H3O+}$ (catión oxonio) formados a partir de los protones procedentes de la ionización del ácido:
 
 $$\begin{align*} 
-\ce{Mg(OH) (s) \leftrightarrows Mg^{2+} (ac) + 2 \; &OH^- (ac)} \\ 
+\ce{Mg(OH)2 (s) \leftrightarrows Mg^{2+} (ac) + 2 \; &OH^- (ac)} \\ 
 &+ \\
 \ce{2 \; &H3O+ \rightarrow 4 H2O}  
 \end{align*}$$
@@ -863,7 +867,7 @@ Estas sales se disuelven también al añadir ácido a la disolución ya que se f
 $$\begin{align*}
 \ce{CoCO3 (s) \leftrightarrows Co^{2+} (ac) + CO3^{2-} (ac)}  \\ 
 \ce{CO3^{2-} (ac) + 2 H3O+ (ac) \leftrightarrows H2CO3 (ac) + 2 H2O (l)}  \\ 
-\ce{H2CO3 (ac) \leftrightarrows CO2 (g) + 2 H2O (l)}  \\ 
+\ce{H2CO3 (ac) \leftrightarrows CO2 (g) + H2O (l)}  \\ 
 \rule{76mm}{0.2mm}  \\
 \ce{CoCO3 (s) + 2 H3O+ (ac) \rightarrow CO2 (g) + 3 H2O (l) + Co^{2+} } 
 \end{align*}$$
@@ -880,17 +884,17 @@ Es típica la disolución del cloruro de plata al añadir amoniaco, ya que al fo
 
 $$\ce{AgCl (s) \leftrightarrows  Ag+ (ac) + Cl- (ac)}$$
 
-$$\ce{Ag+ (ac) + NH3 (ac) \leftrightarrows [Ag(NH3)2]^+ (ac)}$$
+$$\ce{Ag+ (ac) + 2 NH3 (ac) \leftrightarrows [Ag(NH3)2]^+ (ac)}$$
 
-### **Efecto del ión común** {: .caja-subtitulo}
+### **Efecto del ion común** {: .caja-subtitulo}
 
 De la definición de producto de solubilidad se deduce que, al aumentar la concentración de uno de los iones que forman el precipitado, la concentración del otro debe disminuir con el objetivo de que $\ce{Kps}$ permanezca constante.
 
-Es el efecto conocido como “**ión común**”, que es de gran utilidad para el análisis químico, y concretamente para reducir la solubilidad de muchos precipitados, o para precipitar totalmente un ión usando un exceso de agente precipitante. Veámoslo con un ejemplo.
+Es el efecto conocido como “**ión común**”, que es de gran utilidad para el análisis químico, y concretamente para reducir la solubilidad de muchos precipitados, o para precipitar totalmente un ion usando un exceso de agente precipitante. Veámoslo con un ejemplo.
 
 **Ejemplo 5**
 
-A 25 C$^{\circ}$ la solubilidad del $\ce{PbI2}$ en agua pura es 0,7 g/L. Calcule:
+A 25 $^{\circ}$C la solubilidad del $\ce{PbI2}$ en agua pura es 0,7 g/L. Calcule:
 
 a) El producto de solubilidad.
 
@@ -914,4 +918,4 @@ Si comparamos este resultado con la solubilidad que nos da el enunciado (0,7 g/l
 
 <!-- ---
 
-[Descargar Tema 5 en PDF](../pdfs/tema5-equilibrio/tema5-equilibrio.pdf){ .md-button .md-button--primary } -->
+[Descargar Tema 5 en PDF](../pdfs/tema6-equilibrio/tema5-equilibrio.pdf){ .md-button .md-button--primary } -->
