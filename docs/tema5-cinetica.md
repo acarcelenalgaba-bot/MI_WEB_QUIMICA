@@ -277,9 +277,9 @@ Si el proceso se realizara según la ecuación de reacción sería necesario el 
  
 $$\ce{HBr + O2 \rightarrow HBrOO \hspace{3.2cm} \textbf{lenta}}$$
 
-$$\ce{ HBrOO + HBr \rightarrow 2 HBrO \hspace{2.3cm} rápida}$$
+$$\ce{ HBrOO + HBr \rightarrow 2 HBrO \hspace{2.3cm} r\textrm{á}pida}$$
 
-$$\ce{ 2 HBrO + 2 HBr \rightarrow 2 H2O + 2 Br2 \hspace{0.8cm} rápida}$$
+$$\ce{ 2 HBrO + 2 HBr \rightarrow 2 H2O + 2 Br2 \hspace{0.8cm} r\textrm{á}pida}$$
 
 Se observa que en todos los procesos son necesarios dos moléculas para verificarse y que la primera reacción de la cadena es lenta, determinando por tanto la velocidad global de la reacción.
 
