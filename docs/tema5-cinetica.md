@@ -219,7 +219,7 @@ $\ce{3,6*10^{-4} = k * (0,015)^{\alpha} * (0,010)^{\beta} \quad \quad (3)}$
 
 Dividiendo 3 entre 2:
 
-$\ce{\dfrac {(3)}{(2)} \quad \quad \dfrac {\ce{3,6*10^{-4}}{9*10^{-5}}} = \dfrac {\ce{k * (0,015)^{\alpha} * (0,010)^{\beta}}}{\ce{k * (0,015)^{\alpha} * (0,0025)^{\beta}}} }$
+$\ce{\dfrac {(3)}{(2)} \quad \quad \dfrac {\ce{3,6*10^{-4}}}{\ce{9*10^{-5}}} = \dfrac {\ce{k * (0,015)^{\alpha} * (0,010)^{\beta}}}{\ce{k * (0,015)^{\alpha} * (0,0025)^{\beta}}} }$
 
 Se obtiene $\ce{4 = 4^{\beta}}$ de donde se deduce que $\ce{\beta \; = 1}$
 
@@ -239,7 +239,7 @@ $\ce{k = \dfrac {\ce{9 * 10^{-5}}}{\ce{0,015 * 0,0025}} = 2,4 \; mol^{-1}* l* s^
 
 Se llama **mecanismo de reacción** al proceso a través del cual transcurre una reacción.
 
-Una reacción es **elemental** cuando el transcurso de la misma puede representarse mediante una sola ecuación estequiométrica, es decir, se realiza en una sola etapa.
+- Una reacción es **elemental** cuando el transcurso de la misma puede representarse mediante una sola ecuación estequiométrica, es decir, se realiza en una sola etapa.
 
 En las reacciones **elementales** (y solo en ellas) se denomina **molecularidad** al **número de moléculas que intervienen** en el proceso. En ellas, los **órdenes de reacción** coinciden con los **coeficientes estequiométricos**.
 
@@ -247,7 +247,7 @@ Supongamos que la reacción $\ce{A + 2 B \rightarrow AB2}$ es elemental.
 
 En este caso $\ce{\textrm{v} = k * [A]^1 * [B]^2}$, y significa que se produce en un solo choque de tres moléculas: una de A y dos de B.
 
-Una reacción es **compleja** cuando el transcurso de la misma se representa por **varias ecuaciones estequiométricas**, las cuales representan **varias etapas**.
+- Una reacción es **compleja** cuando el transcurso de la misma se representa por **varias ecuaciones estequiométricas**, las cuales representan **varias etapas**.
 
 Supongamos ahora que para la reacción global $\ce{\quad A + 2 B \rightarrow AB2}$
 
