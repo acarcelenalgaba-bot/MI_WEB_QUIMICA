@@ -483,9 +483,7 @@ Aplicando:
 
 $$\ce{\ln\dfrac{\ce{k_2}}{\ce{k_1}} = -\dfrac{\ce{E_a}}{\ce{R}}\left(\dfrac{\ce{1}}{\ce{T_2}}-\dfrac{\ce{1}}{\ce{T_1}}\right)}$$
 
-$$\ce{\ln\dfrac{\ce{8,0*10^{-3}}}{\ce{2,0*10^{-3}}} = -\dfrac{\ce{E_a}}{\ce{8,314}}\left(\dfrac{1}{320}-\dfrac{1}{300}\right)}$$
-
-$$\ce{1,386 = -\dfrac{\ce{E_a}}{\ce{8,314}} (-2,083*10^{-4})}$$
+$$\ce{\ln\dfrac{\ce{8,0*10^{-3}}}{\ce{2,0*10^{-3}}} = -\dfrac{\ce{E_a}}{\ce{8,314}}\left(\dfrac{1}{320}-\dfrac{1}{300}\right) \quad \rightarrow \quad 1,386 = -\dfrac{\ce{E_a}}{\ce{8,314}} (-2,083*10^{-4})}$$
 
 $$\ce{E_a = \dfrac{\ce{1,386*8,314}}{\ce{2,083*10^{-4}}} \approx \; 5,53*10^{4} J/mol \approx \; 55,3 kJ/mol}$$
 
