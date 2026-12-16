@@ -361,7 +361,7 @@ Según sea el valor de la energía desprendida, con respecto a la energía de ac
 
 **Ejemplo**
 
-Para la reacción $\ce{H2 (g) + I2 (g) \rightarrow 2 HI (g)}$ se sabe que la energía de los reactivos es $0\ \ce{kJ/mol}$, la del complejo activado es $170\ \ce{kJ/mol}$ y la de los productos es $-9\ \ce{kJ/mol}$.
+Para la reacción $\ce{H2 (g) + I2 (g) \rightarrow 2 HI (g)}$ se sabe que la energía de los reactivos es $\ce{0 kJ/mol}$, la del complejo activado es $\ce{170 kJ/mol}$ y la de los productos es $\ce{- 9 kJ/mol}$.
 
 **a)** Representa e identifica en un diagrama energético los reactivos, el complejo activado y los productos.
 
@@ -375,9 +375,9 @@ a) En el diagrama, el eje vertical es la energía y el horizontal el transcurso 
 
 ![...](imagenes/tema05/complejo.png){style="display: block; margin: 0 auto; width: 50%; height: auto; border: 1px solid #333;"}
 
-b) $\ce{E_{a,\text{directa}} = E_{\text{complejo}} - E_{\text{reactivos}} = 170 - 0 = 170\ \ce{kJ/mol}}$. El complejo activado es muy inestable porque acumula una gran energía potencial (la energía de activación procedente de la energía cinética de las moléculas que chocan) y tiende a evolucionar hacia un estado de menor energía.
+b) $\ce{E_{a,directa} = E_{complejo} - E_{reactivos} = 170 - 0 = 170 kJ/mol}$. El complejo activado es muy inestable porque acumula una gran energía potencial (la energía de activación procedente de la energía cinética de las moléculas que chocan) y tiende a evolucionar hacia un estado de menor energía.
 
-c) $\ce{\Delta H = E_{\text{productos}} - E_{\text{reactivos}} = -9 - 0 = -9\ \ce{kJ/mol} < 0}$, luego la reacción directa es **exotérmica**, puesto que se desprende energía.
+c) $\ce{\Delta H = E_{productos} - E_{reactivos} = - 9 - 0 = - 9 kJ/mol < 0}$, luego la reacción directa es **exotérmica**, puesto que se desprende energía.
 
 ### **Energía de activación** {: .caja-subtitulo}
 
@@ -413,15 +413,15 @@ Para una reacción $\ce{A \rightarrow B}$ se conocen los siguientes datos: energ
 
 **Solución**
 
-a) $\ce{E_a(directa) = E_{complejo} - E_{reactivos} = 130 - 50 = 80\ kJ/mol}$
+a) $\ce{E_a(directa) = E_{complejo} - E_{reactivos} = 130 - 50 = 80 kJ/mol}$
 
-b) $\ce{E_a(inversa) = E_{complejo} - E_{productos} = 130 - 20 = 110\ kJ/mol}$
+b) $\ce{E_a(inversa) = E_{complejo} - E_{productos} = 130 - 20 = 110 kJ/mol}$
 
-c) $\ce{\Delta H = E_{productos} - E_{reactivos} = 20 - 50 = -30\ kJ/mol}$
+c) $\ce{\Delta H = E_{productos} - E_{reactivos} = 20 - 50 = - 30 kJ/mol}$
 
 Como $\ce{\Delta H < 0}$, la reacción directa es **exotérmica**. Se cumple:
 
-$$\ce{\Delta H = E_a(directa) - E_a(inversa) = 80 - 110 = -30\ kJ/mol}$$
+$$\ce{\Delta H = E_a(directa) - E_a(inversa) = 80 - 110 = - 30 kJ/mol}$$
 
 ## **6. Factores que influyen en la velocidad de reacción**
 
