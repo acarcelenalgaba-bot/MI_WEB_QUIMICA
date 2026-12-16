@@ -239,7 +239,9 @@ $\ce{k = \dfrac {\ce{9 * 10^{-5}}}{\ce{0,015 * 0,0025}} = 2,4 \; mol^{-1}* l* s^
 
 Se llama **mecanismo de reacción** al proceso a través del cual transcurre una reacción.
 
-- Una reacción es **elemental** cuando el transcurso de la misma puede representarse mediante una sola ecuación estequiométrica, es decir, se realiza en una sola etapa.
+<div style="border: 2px solid #320d71; border-radius: 12px; padding: 15px; text-align: left; width: fit-content; margin: 20px 0; display: block; background-color: #fbeed4;">
+  Una reacción es <strong>elemental</strong> cuando el transcurso de la misma puede representarse mediante una sola ecuación estequiométrica, es decir, <strong>se realiza en una sola etapa</strong>.
+</div>
 
 En las reacciones **elementales** (y solo en ellas) se denomina **molecularidad** al **número de moléculas que intervienen** en el proceso. En ellas, los **órdenes de reacción** coinciden con los **coeficientes estequiométricos**.
 
@@ -247,7 +249,9 @@ Supongamos que la reacción $\ce{A + 2 B \rightarrow AB2}$ es elemental.
 
 En este caso $\ce{\textrm{v} = k * [A]^1 * [B]^2}$, y significa que se produce en un solo choque de tres moléculas: una de A y dos de B.
 
-- Una reacción es **compleja** cuando el transcurso de la misma se representa por **varias ecuaciones estequiométricas**, las cuales representan **varias etapas**.
+<div style="border: 2px solid #320d71; border-radius: 12px; padding: 15px; text-align: left; width: fit-content; margin: 20px 0; display: block; background-color: #fbeed4;">
+Una reacción es <strong>compleja</strong> cuando el transcurso de la misma se representa por <strong>varias ecuaciones estequiométricas</strong>, las cuales representan <strong>varias etapas</strong>.
+</div>
 
 Supongamos ahora que para la reacción global $\ce{\quad A + 2 B \rightarrow AB2}$
 
