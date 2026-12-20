@@ -597,47 +597,47 @@ Cuando la constante de equilibrio ($\ce{Kc}$ o $\ce{Kp}$) es **muy pequeña**, l
 
 * **Criterio práctico**: suele ser válida si el valor de $\ce{x}$ (o $\ce{\alpha}$) obtenido es **inferior al 5 %** de la concentración o moles iniciales ($\ce{c_0 - x \approx c_0}$). Si supera ese límite, conviene resolver la ecuación exacta.
 
-**Ejemplo**:
+**Ejemplo**: aproximación en el equilibrio de disociación del agua
 
-En un equilibrio $\ce{2 H2O (g) \leftrightarrows 2 H2 (g) + O2 (g)}$ con $\ce{Kp = 4,2 * 10^{-5}}$ a 2600 K, si se introduce $1\text{ mol}$ de agua en $100\text{ L}$, en función del grado de disociación $\alpha$ obtenemos:
+En un recipiente de 100 L se introduce 1,5 mol de agua y se calienta a 2600 K, estableciéndose el equilibrio: $\ce{\quad 2 H2O(g) \leftrightarrows \ 2 H2(g) + O2(g)}$
 
-$$
-\begin{array}{|l|c|c|c|}
-\hline
-\ce{Moles} & \ce{H2O} & \ce{H2} & \ce{O2} \\ 
-\hline
-\ce{Iniciales} & \ce{1} & \ce{0} & \ce{0} \\ 
-\hline
-\ce{Reaccionan/se forman} & \ce{- 2 x} & \ce{+ 2 x} & \ce{+ x} \\ 
-\hline
-\ce{En funci\text{ó}n del grado} & \ce{- 2 * (1 * \alpha)} & \ce{+ 2 (1 * \alpha)} & \ce{1 * \alpha} \\ 
-\hline
-\ce{Equilibrio} & \ce{1 - 2 * \alpha} & \ce{2 * \alpha} & \ce{\alpha} \\
-\hline
-\end{array}
-$$
+Sabiendo que $\ce{Kp = 4,2 \cdot 10^{-5}}$ a esa temperatura, calcula el grado de disociación $\alpha$ del agua en el equilibrio.
 
-Fracciones molares y presiones parciales:
+Dato: $\ce{R = 0,082 atm \cdot L \cdot mol^{-1} \cdot K^{-1}}$
 
-Con $\ce{n_{eq} (H2O) = 1 - 2 \alpha}$, $\ce{n_{eq} (H2) = 2 \alpha}$, $\ce{n_{eq} (O2) = \alpha}$
+**Solución:**
 
-Moles totales en el equilibrio: $\ce{\quad n_T = n (H2O) + n (H2) + n (O2) = 1 + \alpha}$:
+1. **Tabla en moles** (tomando $\ce{n_0 = 1,5 mol}$ de $\ce{H2O}$ y el convenio estándar $\ce{\alpha \; = \dfrac{n_{\text{disociado}}}{\ce{n_0}} = \dfrac{\ce{2x}}{\ce{1,5}} }$):
 
-$\ce{\chi_{H_2O} = \dfrac {\ce{n (H2O)}}{\ce{n_T}} = \dfrac {\ce{1 - 2\alpha}}{\ce{1 + \alpha}} \implies p_{H_2O} = \chi_{H_2O} * P_T =\dfrac {\ce{1 - 2\alpha}}{\ce{1 + \alpha}} * P_T}$
+| Mol | $\ce{H2O}$ | $\ce{H2}$ | $\ce{O2}$ |
+| :--- | :---: | :---: | :---: |
+| Iniciales | $\ce{1,5}$ | $\ce{0}$ | $\ce{0}$ |
+| Reaccionan / se forman | $\ce{- 1,5 * \alpha}$ | $\ce{+ 1,5 *\alpha}$ | $\ce{+ 0,75 * \alpha}$ |
+| Equilibrio | $\ce{1,5 - 1,5 * \alpha}$ | $\ce{+ 1,5 * \alpha}$ | $\ce{+ 0,75 * \alpha}$ |
 
-$\ce{\chi_{H_2} = \dfrac {\ce{n (H_2)}}{\ce{n_T}} = \dfrac {\ce{2\alpha}}{\ce{1 + \alpha}} \implies p_{H_2} = \chi_{H_2} * P_T  = \dfrac {\ce{2\alpha}}{\ce{1 + \alpha}} * P_T}$
+El número total de moles gaseosos en el equilibrio es:
 
-$\ce{\chi_{O_2} = \dfrac {\ce{n (O_2)}}{\ce{n_T}} = \dfrac {\ce{\alpha}}{\ce{1 + \alpha}} \implies p_{O_2} = \chi_{O_2} * P_T  = \dfrac {\ce{\alpha}}{\ce{1 + \alpha}} * P_T}$
+$$\ce{n_T = 1,5 - 1,5 * \alpha \ + 1,5 * \alpha \ + 0,75 * \alpha \ = 1,5 + 0,75 * \alpha }$$
 
-$$
-\ce{Kp = \dfrac {\ce{P_{H_2}^2 * P_{O_2}}}{\ce{P_{H_2O}^2}} = \dfrac{\ce{4 * \alpha^3 * P_T}}{\ce{(1 + \alpha) * (1 - 2\alpha)^2}}}
-$$
+**Expresión de Kp en función de $\ce{\alpha}$ y $\ce{P_T}$:**
 
-$$
-\ce{Kp = \dfrac{\ce{4 * \alpha^3 * P_T}}{\ce{(1 + \alpha) * (1 - 2\alpha)^2}}}
-$$
+A partir de las presiones parciales en el equilibrio $\ce{p_i = \chi_i \cdot P_T = \dfrac{\ce{n_i}}{\ce{n_T}} \cdot P_T}$:
 
-Como $\ce{Kp}$ es muy pequeña, se aproxima $1 + \alpha \approx 1$ y $1 - 2\alpha \approx 1$. De este modo se evita resolver una ecuación cúbica y se obtiene $\alpha \approx 0,017$ ($1,7\ \%$), valor muy inferior al 5 % que valida la aproximación.
+$$\ce{Kp = \dfrac{\ce{p^2_{H_2} \cdot p_{O_2}}}{\ce{p^2_{H_2O}}} = \dfrac{\left(\ce{\dfrac{\ce{1,5 * \alpha}}{\ce{1,5 + 0,75 * \alpha}} * P_T}  \right)^2 \cdot \left(\ce{\dfrac{\ce{0,75 * \alpha}}{\ce{1,5 + 0,75 * \alpha}} * P_T}\right)}{\left(\ce{\dfrac{\ce{1,5 - 1,5 * \alpha}}{\ce{1,5 + 0,75 * \alpha}} * P_T}\right)^2} = \frac{1,6875 * \alpha^3 \cdot P_T}{(1,5 - 1,5 * \alpha)^2 * (1,5 + 0,75 * \alpha)} }$$
+
+**Sustitución de la presión total en el equilibrio:**
+
+Aplicando la ecuación de los gases ideales en el equilibrio, $\ce{P_T = \dfrac{\ce{n_T * R * T}}{\ce{V}} = \dfrac{\ce{(1,5 + 0,75 * \alpha) * R * T}}{\ce{V}} }$:
+
+$$\ce{Kp = \dfrac{\ce{1,6875 * \alpha^3 \cdot \dfrac{\ce{(1,5 * (1 + \alpha)) R T}}{\ce{V}}}}{\ce{(1,5 - 3 * \alpha)^2 * (1,5 * (1 + \alpha))}} = \dfrac{\ce{1,6875 * \alpha^3 \cdot R \cdot T}}{\ce{(1,5 - 1,5 * \alpha)^2 * V }} }$$
+
+**Aproximación matemática y comprobación:**
+
+Como $\ce{Kp = 4,2 \cdot 10^{-5}}$ es muy pequeña, la disociación será muy baja ($\ce{\alpha \ll 1}$), por lo que aproximamos $\ce{1,5 - 3 * \alpha \approx 1,5}$:
+
+$$\ce{Kp \approx \frac{13,5 * \alpha^3 \cdot R \cdot T}{1,5^2 \cdot V} \implies \alpha \approx \sqrt[3]{\dfrac{\ce{1,5^2 \cdot K_p \cdot V}}{\ce{13,5 * R * T}}} = \sqrt[3]{\dfrac{\ce{1,5^2 * 4,2*10^{-5} * 100}}{\ce{13,5 * 0,082 * 2600}}} \approx 0,0148 \quad (1,4\,\%)}$$
+
+Como el valor obtenido ($\ce{1,4 \,\%}$) es inferior al $\ce{5\,\%}$, la aproximación está validada. (La resolución exacta de la ecuación cúbica da $\ce{\alpha \approx x,xxx}$, es decir, $\ce{x,xxx\,\%}$.)
 
 ## **3. Factores que influyen en el equilibrio. Principio de Le Chatelier**
 

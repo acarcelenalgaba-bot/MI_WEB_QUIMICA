@@ -40,7 +40,6 @@ markdown_extensions:
       toc_depth: 2
   - pymdownx.magiclink
 
-
 plugins:
   - search
   - kroki
