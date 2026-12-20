@@ -382,6 +382,8 @@ $$
 \ce{Kp = \dfrac{\ce{p_{NH_3}^2}}{\ce{p_{N_2} * p_{H_2}^3}} = \dfrac{3^2}{\ce{2 * 6^3}} = \dfrac{9}{432} = 0,021}
 $$
 
+### **Relación entre Kp y Kc** {: .caja-subtitulo}
+
 Para la reacción general: $\ce{\quad \quad \textrm{a} A (g) + \textrm{b} B (g) \leftrightarrows \textrm{c} C (g) + \textrm{d} D (g)}$
 
 Usando la ecuación de los gases podemos relacionar la presión parcial y la concentración (en mol/L) de cada componente:
@@ -397,7 +399,7 @@ $$
 Aplicando el mismo razonamiento para el resto de compuestos de la reacción se obtiene:
 
 $$
-\normalsize{\ce{K_P = \dfrac {\ce{P_C^c * P_D^d}}{\ce{P_A^a * P_B^b}} = \dfrac {\ce{([C] * R * T)^c * ([D] * R * T)^d}}{\ce{([A] * R * T)^a *([B] * R * T)^b}} = \dfrac {\ce{[C]^c * [D]^d}}{\ce{[A]^a * [B]^b}} * \dfrac {\ce{(RT)^c * (RT)^d}}{\ce{(RT)^a * (RT)^b}} = \dfrac {\ce{[C]^c * [D]^d}}{\ce{[A]^a * [B]^b}} * (RT)^{(c+d)-(a+b)} }}
+\ce{K_P = \dfrac {\ce{P_C^c * P_D^d}}{\ce{P_A^a * P_B^b}} = \dfrac {\ce{([C] * R * T)^c * ([D] * R * T)^d}}{\ce{([A] * R * T)^a *([B] * R * T)^b}} = \dfrac {\ce{[C]^c * [D]^d}}{\ce{[A]^a * [B]^b}} * \dfrac {\ce{(RT)^c * (RT)^d}}{\ce{(RT)^a * (RT)^b}} = \dfrac {\ce{[C]^c * [D]^d}}{\ce{[A]^a * [B]^b}} * (RT)^{(c+d)-(a+b)} }
 $$
 
 <div class="arithmatex-box" style=" width: fit-content; font-weight: bold; margin: 20px auto; background-color: #f0f7ff; border: 1px solid #0056b3; padding: 0px 10px; border-radius: 2px; box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15); ">
