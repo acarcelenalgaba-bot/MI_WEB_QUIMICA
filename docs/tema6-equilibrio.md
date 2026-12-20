@@ -602,6 +602,38 @@ Cuando la constante de equilibrio ($\ce{Kc}$ o $\ce{Kp}$) es **muy pequeña**, l
 En un equilibrio $\ce{2 H2O (g) \leftrightarrows 2 H2 (g) + O2 (g)}$ con $\ce{Kp = 4,2 * 10^{-5}}$ a 2600 K, si se introduce $1\text{ mol}$ de agua en $100\text{ L}$, en función del grado de disociación $\alpha$ obtenemos:
 
 $$
+\begin{array}{|l|c|c|c|}
+\hline
+\ce{Moles} & \ce{H2O} & \ce{H2} & \ce{O2} \\ 
+\hline
+\ce{Iniciales} & \ce{1} & \ce{0} & \ce{0} \\ 
+\hline
+\ce{Reaccionan/se forman} & \ce{- 2 x} & \ce{+ 2 x} & \ce{+ x} \\ 
+\hline
+\ce{En funci\text{ó}n del grado} & \ce{- 2 * (1 * \alpha)} & \ce{+ 2 (1 * \alpha)} & \ce{1 * \alpha} \\ 
+\hline
+\ce{Equilibrio} & \ce{1 - 2 * \alpha} & \ce{2 * \alpha} & \ce{\alpha} \\
+\hline
+\end{array}
+$$
+
+Fracciones molares y presiones parciales:
+
+Con $\ce{n_{eq} (H2O) = 1 - 2 \alpha}$, $\ce{n_{eq} (H2) = 2 \alpha}$, $\ce{n_{eq} (O2) = \alpha}$
+
+Moles totales en el equilibrio: $\ce{\quad n_T = n (H2O) + n (H2) + n (O2) = 1 + \alpha}$:
+
+$\ce{\chi_{H_2O} = \dfrac {\ce{n (H2O)}}{\ce{n_T}} = \dfrac {\ce{1 - 2\alpha}}{\ce{1 + \alpha}} \implies p_{H_2O} = \chi_{H_2O} * P_T =\dfrac {\ce{1 - 2\alpha}}{\ce{1 + \alpha}} * P_T}$
+
+$\ce{\chi_{H_2} = \dfrac {\ce{n (H_2)}}{\ce{n_T}} = \dfrac {\ce{2\alpha}}{\ce{1 + \alpha}} \implies p_{H_2} = \chi_{H_2} * P_T  = \dfrac {\ce{2\alpha}}{\ce{1 + \alpha}} * P_T}$
+
+$\ce{\chi_{O_2} = \dfrac {\ce{n (O_2)}}{\ce{n_T}} = \dfrac {\ce{\alpha}}{\ce{1 + \alpha}} \implies p_{O_2} = \chi_{O_2} * P_T  = \dfrac {\ce{\alpha}}{\ce{1 + \alpha}} * P_T}$
+
+$$
+\ce{Kp = \dfrac {\ce{P_{H_2}^2 * P_{O_2}}}{\ce{P_{H_2O}^2}} = \dfrac{\ce{4 * \alpha^3 * P_T}}{\ce{(1 + \alpha) * (1 - 2\alpha)^2}}}
+$$
+
+$$
 \ce{Kp = \dfrac{\ce{4 * \alpha^3 * P_T}}{\ce{(1 + \alpha) * (1 - 2\alpha)^2}}}
 $$
 
