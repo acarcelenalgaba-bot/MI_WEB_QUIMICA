@@ -386,7 +386,9 @@ $$
 
 Para la reacción general: $\ce{\quad \quad \textrm{a} A (g) + \textrm{b} B (g) \leftrightarrows \textrm{c} C (g) + \textrm{d} D (g)}$
 
-Usando la ecuación de los gases podemos relacionar la presión parcial y la concentración (en mol/L) de cada componente:
+Usando la ecuación de los gases ideales podemos relacionar la presión parcial y la concentración (en mol/L) de cada componente:
+
+Para el reactivo A tenemos: 
 
 $$
 \ce{p_A * V = n_A * R * T \hspace{1.5cm} p_A = \dfrac {\ce{n_A}}{\ce{V}} * R * T = c_A * R * T }
