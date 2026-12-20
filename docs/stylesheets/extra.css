@@ -202,3 +202,8 @@ img {
 mjx-container:not([display="true"]) {
   font-size: 1.12em;
 }
+
+.arithmatex-box mjx-container[display="true"] {
+  margin-top: 10px !important;
+  margin-bottom: 10px !important;
+}

@@ -220,7 +220,7 @@ $$
 \quad \ce{Q} = \frac{[\ce{HI}]^2}{\ce{[H2] * [I2]}} = \frac{\left( \dfrac{0,15 \text{ mol}}{3,5 \text{ L}} \right)^2}{\left( \dfrac{0,15 \text{ mol}}{3,5 \text{ L}} \right)^2} = 1
 $$
 
-Como $\ce{Q < Kc}$ el **sistema no está en equilibrio**. Evolucionará hacia el equilibrio desplazándose hacia la derecha (formación de HI) ya que así aumentará el numerador y disminuirá el denominador hasta que $\ce{Q = Kc}$.
+Como $\ce{Q < Kc}$ el **sistema no está en equilibrio**. Evolucionará hacia el equilibrio desplazándose hacia la derecha (formación de HI) ya que de este modo aumentará el numerador y disminuirá el denominador hasta que $\ce{Q = Kc}$.
 
 Supongamos ahora que reaccionan x moles de $\ce{H2}$, podríamos poner:
 
@@ -275,6 +275,8 @@ $\ce{ P = \dfrac {\ce{n_{Tot} * R * T}}{\ce{V}} = \dfrac {\ce{0,60  mol * 0,082 
 En el enunciado se indica que la presión total de la mezcla es de 20 atm. El **sistema no está**, por tanto, en **equilibrio**. Evolucionará hacia él, aumentando la presión, lo que se consigue aumentando el número de moles gaseosos, luego la reacción tenderá a consumir amoniaco y producir nitrógeno e hidrógeno.
 
 b)
+
+Del apartado a) se deduce por tanto que la reacción que se llevará a cabo es: 
 
 $$
 \ce{ 2 NH3 (g) \leftrightarrows N2 (g) + 3 H2 (g)}
@@ -391,25 +393,27 @@ Usando la ecuación de los gases ideales podemos relacionar la presión parcial 
 Para el reactivo A tenemos: 
 
 $$
-\ce{p_A * V = n_A * R * T \hspace{1.5cm} p_A = \dfrac {\ce{n_A}}{\ce{V}} * R * T = c_A * R * T }
+\ce{p_A * V = n_A * R * T \hspace{1.5cm} p_A = \dfrac {\ce{n_A}}{\ce{V}} * R * T = c_A * R * T = [A] * R * T }
 $$
 
-$$
-\ce{p_A = c_A * R * T = [A] * R * T \hspace{1.5cm} [A] = concentraci\acute{\ce{o}}n  de  A  en  \dfrac {\ce{mol}}{\ce{L}} }
-$$
+$\ce{ [A] = concentraci\acute{\ce{o}}n  de  A  en  \dfrac {\ce{mol}}{\ce{L}} }$ 
 
 Aplicando el mismo razonamiento para el resto de compuestos de la reacción se obtiene:
 
 $$
-\ce{K_P = \dfrac {\ce{P_C^c * P_D^d}}{\ce{P_A^a * P_B^b}} = \dfrac {\ce{([C] * R * T)^c * ([D] * R * T)^d}}{\ce{([A] * R * T)^a *([B] * R * T)^b}} = \dfrac {\ce{[C]^c * [D]^d}}{\ce{[A]^a * [B]^b}} * \dfrac {\ce{(RT)^c * (RT)^d}}{\ce{(RT)^a * (RT)^b}} = \dfrac {\ce{[C]^c * [D]^d}}{\ce{[A]^a * [B]^b}} * (RT)^{(c+d)-(a+b)} }
+\ce{K_P = \dfrac {\ce{P_C^c * P_D^d}}{\ce{P_A^a * P_B^b}} = \dfrac {\ce{([C] * R * T)^c * ([D] * R * T)^d}}{\ce{([A] * R * T)^a *([B] * R * T)^b}} = \dfrac {\ce{[C]^c * [D]^d}}{\ce{[A]^a * [B]^b}} * \dfrac {\ce{(RT)^c * (RT)^d}}{\ce{(RT)^a * (RT)^b}} }
 $$
 
-<div class="arithmatex-box" style=" width: fit-content; font-weight: bold; margin: 20px auto; background-color: #f0f7ff; border: 1px solid #0056b3; padding: 0px 10px; border-radius: 2px; box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15); ">
+<div style="display: flex; align-items: center; justify-content: flex-start; gap: 1rem; flex-wrap: wrap; margin: 0.5em 0;">
+  <div class="arithmatex">
+    $$\ce{K_P = \dfrac{[\text{C}]^c \cdot [\text{D}]^d}{[\text{A}]^a \cdot [\text{B}]^b} \cdot (RT)^{(c+d)-(a+b)}}$$
+  </div>
 
-$$
-\ce{Kp = Kc * (R * T)^{\Delta n}}
-$$
+  <span style="font-size: 1.6rem; font-weight: bold; color: #010912;">→</span>
 
+  <div class="arithmatex-box" style="width: fit-content; font-weight: bold; margin: 0; background-color: #f0f7ff; border: 1px solid #0056b3; padding: 2px 5px; border-radius: 2px; box-shadow: 0 5px 10px rgba(0, 86, 179, 0.15);">
+    $$\ce{Kp = Kc \cdot (R \cdot T)^{\Delta n}}$$
+  </div>
 </div>
 
 $\ce{\Delta n}$ = incremento del número de moles gaseosos
@@ -468,7 +472,7 @@ $\ce{Kc = \dfrac {\ce{[PCl5]}}{\ce{[PCl3] * [Cl2]}} = \dfrac {\ce{0,965  moles *
 
 Y ahora calculamos $\ce{Kp}$, sabiendo que $\ce{\Delta n = 1 - 2 = -1}$
 
-$\ce{Kp = Kc * (RT)^{\Delta n} = 96,7  moles^{-1} * L * ( 0,082  atm * L * K^{-1} * mol^{-1} * 473 K)^{-1} = \boxed{\ce{2,49 }} }$
+$\ce{Kp = Kc * (RT)^{\Delta n} = 96,7 * ( 0,082 * 473)^{-1} = \boxed{\ce{2,49 }} }$
 
 **Ejemplo**
 
@@ -487,6 +491,7 @@ Como en el enunciado se dice que no existe cloro inicialmente, el equilibrio, fo
 $$
 \ce{COCl2 (g)  \leftrightarrows CO (g) + Cl2 (g) }
 $$
+
 
 $$
 \begin{array}{|l|c|c|c|}
@@ -533,6 +538,8 @@ $\ce{Kp = \dfrac {\ce{P_{\ce{COCl2}}}}{\ce{P_{CO} * P_{\ce{Cl2}}}} = \dfrac {\ce
 Y para calcular $\ce{Kc}$:    $\ce{\quad K_C = \dfrac {\ce{K_P}}{\ce{(RT)^{\Delta n}}} }$
 
 $\ce{Kc = \dfrac {\ce{0,163}}{\ce{(0,082 * 668)^{-1}}} = \boxed{\ce{8,87}} }$
+
+### **Relación entre Kc y el grado de disociación** {: .caja-subtitulo}
 
 Una de las aplicaciones importantes de $\ce{Kc}$ es el cálculo del rendimiento de una reacción química, es decir, el grado de desplazamiento hacia los productos. Obviamente, cuanto mayor sea $\ce{Kc}$, mayor será ese desplazamiento hacia los productos.
 
@@ -586,9 +593,9 @@ $$
 
 ### **Estrategias de aproximación matemática en equilibrios** {: .caja-subtitulo}
 
-Cuando la constante de equilibrio ($\ce{Kc}$ o $\ce{Kp}$) es **muy pequeña**, la cantidad de reactivo que se consume ($x$ o $\alpha$) suele ser despreciable frente a la cantidad inicial. Esta aproximación permite simplificar ecuaciones de segundo grado o de grado superior (cúbicas).
+Cuando la constante de equilibrio ($\ce{Kc}$ o $\ce{Kp}$) es **muy pequeña**, la cantidad de reactivo que se consume ($\ce{x}$ o $\ce{\alpha}$) suele ser despreciable frente a la cantidad inicial. Esta aproximación permite simplificar ecuaciones de segundo grado o de grado superior (cúbicas).
 
-* **Criterio práctico**: suele ser válida si el valor de $x$ (o $\alpha$) obtenido es **inferior al 5 %** de la concentración o moles iniciales ($c_0 - x \approx c_0$). Si supera ese límite, conviene resolver la ecuación exacta.
+* **Criterio práctico**: suele ser válida si el valor de $\ce{x}$ (o $\ce{\alpha}$) obtenido es **inferior al 5 %** de la concentración o moles iniciales ($\ce{c_0 - x \approx c_0}$). Si supera ese límite, conviene resolver la ecuación exacta.
 
 **Ejemplo**:
 
