@@ -645,7 +645,10 @@ Una vez establecido el equilibrio en un sistema, éste **se puede ver alterado**
 
 Según el **principio de Le Chatelier** (1884):
 
-"**Si un sistema en equilibrio es perturbado (se modifican alguno de los factores que influyen en el mismo: temperatura, presión o concentración), evolucionará en el sentido de anular (contrarrestar) la perturbación introducida hasta alcanzar de nuevo el equilibrio**"
+<div style="border: 2px solid #320d71; border-radius: 12px; padding: 15px; text-align: left; width: fit-content; margin: 20px 0; display: block; background-color: #d8f4f7;">
+  Si un sistema en equilibrio es perturbado (se modifican alguno de los factores que influyen en el mismo: temperatura, presión o concentración), evolucionará en el sentido de anular (contrarrestar) la perturbación introducida hasta alcanzar de nuevo el equilibrio
+</div>
+
 
 ### **3.1. Efecto de la temperatura** {: .caja-subtitulo}
 
