@@ -649,7 +649,6 @@ Según el **principio de Le Chatelier** (1884):
   Si un <strong>sistema en equilibrio es perturbado</strong> (se modifican alguno de los factores que influyen en el mismo: temperatura, presión o concentración), evolucionará en el sentido de <strong>anular (contrarrestar)</strong> la perturbación introducida hasta alcanzar de nuevo el equilibrio
 </div>
 
-
 ### **3.1. Efecto de la temperatura** {: .caja-subtitulo}
 
 **Es la única variable que, además de influir en el equilibrio, modifica el valor de su constante**.
