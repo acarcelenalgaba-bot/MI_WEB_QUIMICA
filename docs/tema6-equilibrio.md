@@ -629,15 +629,15 @@ $$\ce{Kp = \dfrac{\ce{p^2_{H_2} \cdot p_{O_2}}}{\ce{p^2_{H_2O}}} = \dfrac{\left(
 
 Aplicando la ecuación de los gases ideales en el equilibrio, $\ce{P_T = \dfrac{\ce{n_T * R * T}}{\ce{V}} = \dfrac{\ce{(1,5 + 0,75 * \alpha) * R * T}}{\ce{V}} }$:
 
-$$\ce{Kp = \dfrac{\ce{1,6875 * \alpha^3 \cdot \dfrac{\ce{(1,5 * (1 + \alpha)) R T}}{\ce{V}}}}{\ce{(1,5 - 3 * \alpha)^2 * (1,5 * (1 + \alpha))}} = \dfrac{\ce{1,6875 * \alpha^3 \cdot R \cdot T}}{\ce{(1,5 - 1,5 * \alpha)^2 * V }} }$$
+$$\ce{Kp = \dfrac{\ce{1,6875 * \alpha^3 \cdot \dfrac{\ce{(1,5 + 0,75 * \alpha) R T}}{\ce{V}}}}{\ce{(1,5 - 1,5 * \alpha)^2 * (1,5 + 0,75 * \alpha)}} = \dfrac{\ce{1,6875 * \alpha^3 \cdot R \cdot T}}{\ce{(1,5 - 1,5 * \alpha)^2 * V }} }$$
 
 **Aproximación matemática y comprobación:**
 
-Como $\ce{Kp = 4,2 \cdot 10^{-5}}$ es muy pequeña, la disociación será muy baja ($\ce{\alpha \ll 1}$), por lo que aproximamos $\ce{1,5 - 3 * \alpha \approx 1,5}$:
+Como $\ce{Kp = 4,2 \cdot 10^{-5}}$ es muy pequeña, la disociación será muy baja ($\ce{\alpha \ll 1}$), por lo que aproximamos $\ce{1,5 - 1,5 * \alpha \approx 1,5}$:
 
-$$\ce{Kp \approx \frac{13,5 * \alpha^3 \cdot R \cdot T}{1,5^2 \cdot V} \implies \alpha \approx \sqrt[3]{\dfrac{\ce{1,5^2 \cdot K_p \cdot V}}{\ce{13,5 * R * T}}} = \sqrt[3]{\dfrac{\ce{1,5^2 * 4,2*10^{-5} * 100}}{\ce{13,5 * 0,082 * 2600}}} \approx 0,0148 \quad (1,4\,\%)}$$
+$$\ce{Kp \approx \frac{1,6875 * \alpha^3 \cdot R \cdot T}{1,5^2 \cdot V} \implies \alpha \approx \sqrt[3]{\dfrac{\ce{1,5^2 \cdot Kp \cdot V}}{\ce{1,6875 * R * T}}} = \sqrt[3]{\dfrac{\ce{1,5^2 * 4,2*10^{-5} * 100}}{\ce{1,6875 * 0,082 * 2600}}} \approx 0,0297 \quad (2,97\,\%)}$$
 
-Como el valor obtenido ($\ce{1,4 \,\%}$) es inferior al $\ce{5\,\%}$, la aproximación está validada. (La resolución exacta de la ecuación cúbica da $\ce{\alpha \approx x,xxx}$, es decir, $\ce{x,xxx\,\%}$.)
+Como el valor obtenido ($\ce{2,97 \,\%}$) es inferior al $\ce{5\,\%}$, la aproximación está validada. (La resolución exacta de la ecuación cúbica da $\ce{\alpha \approx 0,0291}$, es decir, $\ce{2,91\,\%}$.)
 
 ## **3. Factores que influyen en el equilibrio. Principio de Le Chatelier**
 
