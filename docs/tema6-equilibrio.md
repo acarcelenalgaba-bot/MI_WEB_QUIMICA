@@ -797,17 +797,17 @@ Ejemplos:
 
 $$
 \begin{array}{ll}
-\ce{AgCl  (s) \leftrightarrows  Ag^+  (ac) + Cl^-  (ac)} & \ce{\quad K_{PS} = [Ag^+] * [Cl^-] }  \\
+\ce{AgCl  (s) \leftrightarrows  Ag^+  (ac) + Cl^-  (ac)} & \ce{\quad Kps = [Ag^+] * [Cl^-] }  \\
 \\
-\ce{PbI2  (s) \leftrightarrows  Pb^{2+}  (ac) + 2  I^-  (ac)} & \ce{\quad K_{PS} = [Pb^{2+}] * [I^-]^2}  \\ 
+\ce{PbI2  (s) \leftrightarrows  Pb^{2+}  (ac) + 2  I^-  (ac)} & \ce{\quad Kps = [Pb^{2+}] * [I^-]^2}  \\ 
 \\
-\ce{BaSO4  (s) \leftrightarrows  Ba^{2+}  (ac) + SO4^{2-}  (ac)} & \ce{\quad K_{PS} = [Ba^{2+}] * [SO4^{2-}]}  \\
+\ce{BaSO4  (s) \leftrightarrows  Ba^{2+}  (ac) + SO4^{2-}  (ac)} & \ce{\quad Kps = [Ba^{2+}] * [SO4^{2-}]}  \\
 \\
-\ce{CoCO3  (s) \leftrightarrows  Co^{2+}  (ac) + CO3^{2-}  (ac)} & \ce{\quad K_{PS} = [Co^{2+}] * [CO3^{2-}]} \\
+\ce{CoCO3  (s) \leftrightarrows  Co^{2+}  (ac) + CO3^{2-}  (ac)} & \ce{\quad Kps = [Co^{2+}] * [CO3^{2-}]} \\
 \\
-\ce{Fe(OH)3  (s) \leftrightarrows  Fe^{3+}  (ac) + 3  OH^{-}  (ac)} & \ce{\quad K_{PS} = [Fe^{3+}] * [OH^{-}]^3}  \\
+\ce{Fe(OH)3  (s) \leftrightarrows  Fe^{3+}  (ac) + 3  OH^{-}  (ac)} & \ce{\quad Kps = [Fe^{3+}] * [OH^{-}]^3}  \\
 \\
-\ce{PbS  (s) \leftrightarrows  Pb^{2+}  (ac) + S^{2-} (ac)} & \ce{\quad K_{PS} = [Pb^{2+}] * [S^{2-}]}
+\ce{PbS  (s) \leftrightarrows  Pb^{2+}  (ac) + S^{2-} (ac)} & \ce{\quad Kps = [Pb^{2+}] * [S^{2-}]}
 \end{array}
 $$
 
