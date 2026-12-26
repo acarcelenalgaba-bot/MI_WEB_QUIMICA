@@ -959,6 +959,8 @@ $$
 \ce{Cd(OH)2 (s) \quad \leftrightarrows \quad \underset{\rule{0pt}{1.3em}\ce{S}}{Cd^{2+} (ac)} + \underset{\rule{0pt}{1.3em}\ce{2 * S}}{2 OH- (ac)}}
 $$
 
+Se deduce pues que la constante del producto de solubilidad será:
+
 $$
 \ce{Kps = [Cd^{2+}] * [OH-]^2 \quad \rightarrow \quad [OH-] = \sqrt{\dfrac{\ce{Kps}}{\ce{[Cd^{2+}]}} } = \sqrt{\dfrac{\ce{1,2 * 10^{-14}}}{\ce{7,38 * 10^{-9}}}} = 1,28 * 10^{-3} M}
 $$
@@ -966,6 +968,8 @@ $$
 $$
 \ce{pOH = -\log \ (1,28 * 10^{-3}) = 2,89 \quad \rightarrow \quad \ pH = 14 - 2,89 = 11,1}
 $$
+
+### **Relación entre Kps y Q** {: .caja-subtitulo}
 
 La constante de solubilidad está relacionada con las concentraciones máximas de los iones en disolución, de tal manera que si definimos (de forma análoga a como se hizo en el tratamiento de la constante de equilibrio) un producto de concentraciones (**producto iónico**) análogo al producto de solubilidad, pero con concentraciones que no sean las correspondientes al equilibrio:
 
