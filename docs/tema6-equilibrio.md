@@ -12,9 +12,11 @@ Se suele denominar **proceso directo** al que va de izquierda a derecha, y **pro
 
 Se dice que se ha **alcanzado el equilibrio químico** cuando la **velocidad** a la que ocurre el **proceso directo es igual** a la que se produce el **inverso**. De manera que la cantidad global de A, B, C y D permanece constante en el tiempo, aunque **la reacción química no se para en ningún momento**. Por eso se habla de “**equilibrio dinámico**”.
 
-Ejemplo: $\ce{\quad N2O4 (g) \leftrightarrows 2 NO2 (g)}$
+### **Ejemplo**: {: .caja-subtitulo2}
 
 El tetraóxido de dinitrógeno gaseoso se descompone en dióxido de nitrógeno que a su vez vuelve a dar el óxido original.
+
+$$\ce{\quad N2O4 (g) \leftrightarrows 2 NO2 (g)}$$
 
 En la tabla que se facilita a continuación se observa la variación con el tiempo de las concentraciones de los compuestos implicados:
 
@@ -68,7 +70,7 @@ Si **$\ce{K \approx 1}$**: En el equilibrio, las concentraciones de reactivos y 
 
 Si **$\ce{K}$ es muy pequeña**: La reacción está muy desplazada hacia los reactivos. **Apenas se forman productos**.
 
-**Ejemplos**:
+### **Ejemplos**: {: .caja-subtitulo2}
 
 * **$\ce{K}$ muy grande**: $\ce{\quad 2 H2 (g) + O2 (g) \leftrightarrows 2 H2O (g)}$ tiene una $\ce{Kc = 3,5 * 10^{41}}$ a 298 K.
   
@@ -89,7 +91,7 @@ Si **$\ce{K}$ es muy pequeña**: La reacción está muy desplazada hacia los rea
 
 * Su **expresión** (y por tanto su valor numérico) **depende de la forma en la que esté ajustada la ecuación** correspondiente.
 
-**Ejemplos**:
+### **Ejemplos**: {: .caja-subtitulo2}
 
 \begin{array}{lll} 
 \ce{\dfrac {1}{2} N2 (g) + \dfrac {3}{2} H2 (g) \leftrightarrows NH3 (g)} & \hspace{1cm} & \ce{Kc = \dfrac {\ce{[NH3]}}{\ce{[N2]^{1/2} * [H2]^{3/2}}} } \\
@@ -101,7 +103,9 @@ Si **$\ce{K}$ es muy pequeña**: La reacción está muy desplazada hacia los rea
 
 * Si en la reacción **intervienen sólidos o líquidos puros** (reacción **heterogénea**), dado que su **concentración es constante**, se considera **incluida** en el valor de la constante de equilibrio.
 
-**Ejemplo**: $\ce{\quad CaCO3 (s) \leftrightarrows CaO (s) + CO2 (g)}$
+### **Ejemplo**: {: .caja-subtitulo2}
+
+$\ce{\quad CaCO3 (s) \leftrightarrows CaO (s) + CO2 (g)}$
 
 $$
 \ce{Kc^' = \dfrac {\ce{[CaO] * [CO2]}}{\ce{[CaCO3]}} }
@@ -117,7 +121,7 @@ $$
 
 * Si se **invierte una reacción química**, la constante de equilibrio de la reacción es la **inversa** de la reacción directa.
 
-**Ejemplo**:
+### **Ejemplo**: {: .caja-subtitulo2}
 
 $$
 \left.
@@ -132,7 +136,7 @@ $$
 
 * Si **multiplicamos** una ecuación química por un número, **n**, la constante de equilibrio de la nueva reacción es igual a la de la antigua **elevada a la n-ésima potencia**.
 
-**Ejemplo**:
+### **Ejemplo**: {: .caja-subtitulo2}
 
 $$
 \left.
@@ -147,7 +151,7 @@ $$
 
 * Si **se suman dos ecuaciones** para dar una tercera, la constante de equilibrio de esta es el **producto** de las dos primeras.
 
-**Ejemplo**:
+### **Ejemplo**: {: .caja-subtitulo2}
 
 $$
 \begin{array}{lll}
@@ -159,7 +163,7 @@ $$
 
 * $\ce{Kc}$ puede tener unidades o no, dependerá de la ecuación considerada$^{(1)}$
 
-**Ejemplos**:
+### **Ejemplos**: {: .caja-subtitulo2}
 
 $$
 \begin{aligned}
@@ -193,7 +197,7 @@ En este caso, se pueden producir tres casos dependiendo donde se encuentre la re
 
 * $\ce{Q > Kc}$ el sistema no está en equilibrio. Evolucionará hacia el equilibrio disminuyendo las concentraciones de los productos (situadas en el numerador) y aumentando las de los reactivos (situadas en el denominador). Esto es: se **consumen los productos** para dar los reactivos **hasta alcanzar el equilibrio**.
 
-**Ejemplo**
+### **Ejemplo**: {: .caja-subtitulo2}
 
 La reacción: $\ce{H2 (g) + I2 (g) \leftrightarrows  2 HI(g)}$ tiene una $\ce{Kc = 50,2}$, a 445 $^{\circ}$C. En un recipiente de 3,5 L, en el que previamente se ha realizado el vacío, se introducen 0,30 g de $\ce{H2}$ (g), 38,07 g de $\ce{I2}$ (g) y 19,18 g de HI (g) a 445 $^{\circ}$C.
 
@@ -254,7 +258,7 @@ $\ce{[HI] = \dfrac {\ce{0,15 + 2 * x  mol}}{\ce{3,5  L }} = \dfrac {\ce{0,15 + 2
 
 $\ce{[H2] = [I2] = \dfrac {\ce{0,15 - x  mol}}{\ce{3,5  L }} = \dfrac {\ce{0,15 - 0,100  mol}}{\ce{3,5  L }} = \boxed{\ce{ 0,014  \dfrac {mol}{L}}} }$
 
-**Ejemplo**
+### **Ejemplo**: {: .caja-subtitulo2}
 
 En un recipiente de 2 L, en el que inicialmente se ha realizado el vacío, se introducen 0,30 moles de $\ce{H2}$ (g), 0,20 moles de $\ce{NH3}$ (g) y 0,10 moles de $\ce{N2}$ (g). La mezcla se calienta hasta 400 $^{\circ}$C estableciéndose el equilibrio: $\ce{N2 (g) + 3 H2 (g) \leftrightarrows  2 NH3 (g)}$. La presión total de la mezcla gaseosa en el equilibrio es de 20 atmósferas.
 
@@ -344,7 +348,7 @@ $$
 
 </div>
 
-**Ejemplo**:
+### **Ejemplo**: {: .caja-subtitulo2}
 
 En un recipiente cerrado tenemos una mezcla de 2 moles de $\ce{N2}$ y 3 moles de $\ce{O2}$ a una presión total de 10 atm. Calcule la presión parcial de cada gas.
 
@@ -376,7 +380,7 @@ donde, $\ce{p_A}$ = presión parcial del componente A; $\ce{p_B}$ = presión par
 
 **Nota:** Al igual que ocurría con $\ce{Kc}$, en la expresión de $\ce{Kp}$ tampoco se incluyen los sólidos ni los líquidos puros, solo las sustancias en estado gaseoso.
 
-**Ejemplo**:
+### **Ejemplo**: {: .caja-subtitulo2}
 
 Para la síntesis del amoníaco: $\ce{N2 (g) + 3 H2 (g) \leftrightarrows 2 NH3 (g)}$, si en el equilibrio a 400 $^{\circ}$C las presiones parciales son $\ce{p_{N_2} = 2\ atm}$, $\ce{p_{H_2} = 6\ atm}$ y $\ce{p_{NH_3} = 3\ atm}$, el valor de $\ce{Kp}$ será:
 
@@ -418,7 +422,7 @@ $$
 
 $\ce{\Delta n}$ = incremento del número de moles gaseosos
 
-**Ejemplo**
+### **Ejemplo**: {: .caja-subtitulo2}
 
 En un recipiente de 2,0 L, en el que previamente se ha realizado el vacío, se introducen 1,5 moles de $\ce{PCl5}$ (g), 0,5 moles de $\ce{PCl3}$ (g) y 1,0 mol de $\ce{Cl2}$ (g). La mezcla se calienta a 200 $^{\circ}$C, alcanzándose el equilibrio:
 
@@ -474,7 +478,7 @@ Y ahora calculamos $\ce{Kp}$, sabiendo que $\ce{\Delta n = 1 - 2 = -1}$
 
 $\ce{Kp = Kc * (RT)^{\Delta n} = 96,7 * ( 0,082 * 473)^{-1} = \boxed{\ce{2,49 }} }$
 
-**Ejemplo**
+### **Ejemplo**: {: .caja-subtitulo2}
 
 En un matraz de 1,75 L, en el que previamente se ha realizado el vacío, se introducen 0,1 moles de CO (g) y 1 mol de $\ce{COCl2}$ (g). A continuación se establece el equilibrio a 668 K: $\ce{\quad CO (g) + Cl2 (g) \leftrightarrows  COCl2 (g) \quad}$ Si en el equilibrio la presión parcial de $\ce{Cl2}$ (g) es 10 atm, calcule:
 
@@ -557,7 +561,7 @@ Multiplicando el cociente por 100 obtendríamos el grado de disociación en porc
 
 Hay que avisar que en este contexto, “disociación” puede no coincidir exactamente con una separación en dos partes de una sustancia, sino que en general, se refiere al grado de reacción.
 
-**Ejemplo**:
+### **Ejemplo**: {: .caja-subtitulo2}
 
 En un recipiente de 2 L se introducen 0,5 moles de $\ce{PCl5}$ (g) y se calienta a 250 $^{\circ}$C, estableciéndose el equilibrio $\ce{PCl5 (g) \leftrightarrows PCl3 (g) + Cl2 (g)}$. Si el grado de disociación del $\ce{PCl5}$ es del 40 %, calcule el valor de $\ce{Kc}$.
 
@@ -597,7 +601,9 @@ Cuando la constante de equilibrio ($\ce{Kc}$ o $\ce{Kp}$) es **muy pequeña**, l
 
 * **Criterio práctico**: suele ser válida si el valor de $\ce{x}$ (o $\ce{\alpha}$) obtenido es **inferior al 5 %** de la concentración o moles iniciales ($\ce{c_0 - x \approx c_0}$). Si supera ese límite, conviene resolver la ecuación exacta.
 
-**Ejemplo**: aproximación en el equilibrio de disociación del agua
+### **Ejemplo**: {: .caja-subtitulo2}
+
+Aproximación en el equilibrio de disociación del agua
 
 En un recipiente de 100 L se introduce 1,5 mol de agua y se calienta a 2600 K, estableciéndose el equilibrio: $\ce{\quad 2 H2O(g) \leftrightarrows \ 2 H2(g) + O2(g)}$
 
@@ -695,6 +701,8 @@ Un error muy común es pensar que al cambiar las concentraciones cambia el valor
 
 * **Adición de un catalizador**: Un catalizador disminuye la energía de activación de la reacción directa y de la inversa en la misma cuantía, acelerando ambas velocidades por igual. Por lo tanto, **NO modifica la posición del equilibrio** ni altera el valor de $\ce{Kc}$ o $\ce{Kp}$; únicamente consigue que el equilibrio se alcance en **menos tiempo**.
 
+![...](imagenes/tema06/catalizador.png){style="display: block; margin: 0 auto; width: 50%; height: auto;"}
+
 * **Adición de un gas inerte** (como argón, $\ce{Ar}$, o helio, $\ce{He}$, que no reaccionan con los componentes del equilibrio):
 
       - **A volumen y temperatura constantes**: Aunque la presión total del recipiente aumenta, los moles de los gases que participan en la reacción y el volumen que ocupan no cambian. Por tanto, sus **presiones parciales y concentraciones permanecen constantes**, y el equilibrio **NO se desplaza**.
@@ -745,7 +753,7 @@ Aunque no es de este tema, recordad sin embargo que la **solubilidad de los gase
 
 ![...](imagenes/tema06/eq7.png){style="display: block; margin: 0 auto; width: 50%; height: auto; border: 1px solid #333;"}
 
-**Ejemplo**:
+### **Ejemplo**: {: .caja-subtitulo2}
 
 * **Sólidos**: Es más fácil disolver azúcar en un vaso de leche caliente que en uno de leche fría, porque al aumentar la temperatura aumenta su solubilidad.
 
@@ -793,7 +801,7 @@ $$
 
 </div>
 
-Ejemplos:
+### **Ejemplos**: {: .caja-subtitulo2}
 
 $$
 \begin{array}{ll}
@@ -811,7 +819,9 @@ $$
 \end{array}
 $$
 
-La constante del producto de solubilidad se puede relacionar fácilmente con la (muy pequeña) solubilidad de los compuestos.
+### **Relación entre Kps y solubilidad** {: .caja-subtitulo}
+
+La constante del producto de solubilidad (**Kps**) se puede relacionar fácilmente con la (muy pequeña) solubilidad de los compuestos (**s**).
 
 Si suponemos que la solubilidad del AgCl es **s** (moles/L), podemos escribir:
 
@@ -837,7 +847,7 @@ Son muy frecuentes los ejercicios en los que a partir de s hay que calcular $\ce
 
 Veamos un par de ejemplos.
 
-**Ejemplo**
+### **Ejemplo**: {: .caja-subtitulo2}
 
 La solubilidad del cloruro de plata en agua es de $\ce{1,92 * 10^{-4}}$ g de compuesto por 100 mL de disolución. Calcule la constante de solubilidad del cloruro de plata.
 
@@ -869,7 +879,7 @@ $$
 \ce{Kps = [Ag+] * [Cl-] = s * s = s^2 = (1,34 * 10^{-5})^2 = 1,80 * 10^{-10} }
 $$
 
-**Ejemplo**
+### **Ejemplo**: {: .caja-subtitulo2}
 
 Se añaden 10 mg de carbonato de estroncio sólido, $\ce{SrCO3}$ (s), a 2 L de agua pura. Calcule la cantidad de SrCO3 (s) que queda sin disolver. Suponga que no hay variación de volumen al añadir el sólido al agua.
 
@@ -905,24 +915,56 @@ $$
 
 ### **Relación entre solubilidad de hidróxidos y pH / pOH** {: .caja-subtitulo}
 
-En el caso de hidróxidos poco solubles, la concentración de iones $\ce{OH-}$ en el equilibrio está directamente relacionada con el **pOH** y el **pH** de la disolución (a 25 $^{\circ}$C):
+En el caso de hidróxidos poco solubles, la concentración de iones $\ce{OH-}$ en el equilibrio está directamente relacionada con el **pH** y el **pOH** de la disolución (a 25 $^{\circ}$C), medidas (normalmente en una escala logarítmica de 0 a 14) que indica qué tan ácida o básica (alcalina) es una disolución acuosa:
+
+<div style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; margin: 20px auto;">
+
+  <div class="arithmatex-box" style="width: fit-content; font-weight: bold; background-color: #f0f7ff; border: 1px solid #0056b3; padding: 0px 10px; border-radius: 2px; box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);">
 
 $$
-\ce{pH = -\log [H3O+] \quad \ pOH = -\log [OH-] \quad \ pH + pOH = 14}
+\ce{pH = - \log \ [H3O+]}
 $$
+
+  </div>
+
+  <div class="arithmatex-box" style="width: fit-content; font-weight: bold; background-color: #f0f7ff; border: 1px solid #0056b3; padding: 0px 10px; border-radius: 2px; box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);">
+
+$$
+\ce{pOH = - \log \ [OH-]}
+$$
+
+  </div>
+
+  <div class="arithmatex-box" style="width: fit-content; font-weight: bold; background-color: #f0f7ff; border: 1px solid #0056b3; padding: 0px 10px; border-radius: 2px; box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);">
+
+$$
+\ce{pH + pOH = 14}
+$$
+
+  </div>
+
+</div>
 
 Así, conociendo el pH de una disolución saturada de un hidróxido podemos obtener $[\ce{OH-}]$ y calcular $\ce{Kps}$; o, a la inversa, conociendo la concentración de un catión metálico y $\ce{Kps}$, determinar el **pH mínimo** al que comienza su precipitación.
 
-**Ejemplo**:
+### **Ejemplo**: {: .caja-subtitulo2}
 
-¿Cuál es el pH mínimo necesario para que comience a precipitar $\ce{Cd(OH)2}$ ($\ce{Kps = 1,2 * 10^{-14}}$) en una disolución con $\ce{[Cd^{2+}] = 7,38 * 10^{-9} M}$?
+¿Cuál es el pH mínimo necesario para que comience a precipitar $\ce{Cd(OH)2}$ en una disolución con $\ce{[Cd^{2+}] = 7,38 * 10^{-9} M}$?
+
+Dato: $\ce{Kps = 1,2 * 10^{-14}}$
+
+La reacción de precipitación que ocurre en la disolución es: 
 
 $$
-\ce{Kps = [Cd^{2+}] * [OH-]^2 \Rightarrow [OH-] = \sqrt{\dfrac{\ce{1,2 * 10^{-14}}}{\ce{7,38 * 10^{-9}}}} = 1,28 * 10^{-3} M}
+\ce{Cd(OH)2 (s) \quad \leftrightarrows \quad \underset{\rule{0pt}{1.3em}\ce{S}}{Cd^{2+} (ac)} + \underset{\rule{0pt}{1.3em}\ce{2 * S}}{2 OH- (ac)}}
 $$
 
 $$
-\ce{pOH = -\log(1,28 * 10^{-3}) = 2,89 \Rightarrow \ pH = 14 - 2,89 = 11,1}
+\ce{Kps = [Cd^{2+}] * [OH-]^2 \quad \rightarrow \quad [OH-] = \sqrt{\dfrac{\ce{Kps}}{\ce{[Cd^{2+}]}} } = \sqrt{\dfrac{\ce{1,2 * 10^{-14}}}{\ce{7,38 * 10^{-9}}}} = 1,28 * 10^{-3} M}
+$$
+
+$$
+\ce{pOH = -\log \ (1,28 * 10^{-3}) = 2,89 \quad \rightarrow \quad \ pH = 14 - 2,89 = 11,1}
 $$
 
 La constante de solubilidad está relacionada con las concentraciones máximas de los iones en disolución, de tal manera que si definimos (de forma análoga a como se hizo en el tratamiento de la constante de equilibrio) un producto de concentraciones (**producto iónico**) análogo al producto de solubilidad, pero con concentraciones que no sean las correspondientes al equilibrio:
@@ -943,7 +985,7 @@ $$
 
 * Si $\ce{Q > Kps}$ $\quad$ Estamos **por encima del punto de saturación de la disolución**. Solo se disolverá sustancia hasta que la disolución se sature. El resto se depositará en el fondo.
 
-**Ejemplo**
+### **Ejemplo**: {: .caja-subtitulo2}
 
 Indique, de forma razonada, si se formará precipitado en una disolución que contenga las siguientes concentraciones: $\ce{[Ca^{2+}] = 0,0037; [CO3^{2-}] = 0,0068}$.
 
@@ -971,7 +1013,7 @@ $$
 
 **Como $\ce{\textbf{Q > Kps}}$ se formará precipitado.**
 
-**Ejemplo**
+### **Ejemplo**: {: .caja-subtitulo2}
 
 Si mezclamos 10,0 mL de una disolución acuosa de $\ce{BaCl2}$ 0,10 M con 40,0 mL de una disolución acuosa de $\ce{Na2SO4}$ 0,025 M.
 
@@ -1056,7 +1098,7 @@ Cuando en una misma disolución coexisten varios iones capaces de precipitar al 
 * Si las sales tienen la **misma estequiometría**, basta con comparar sus constantes: precipita primero la de **menor $\ce{Kps}$**.
 * Si las sales tienen **distinta estequiometría**, no basta con mirar solo $\ce{Kps}$; hay que **calcular la concentración mínima** de agente precipitante necesaria para cada una.
 
-**Ejemplo**:
+### **Ejemplo**: {: .caja-subtitulo2}
 
 Si a una disolución que contiene igual concentración de iones $\ce{CrO4^{2-}}$ y $\ce{SO4^{2-}}$ se le añade progresivamente $\ce{Ag+}$, las posibles sales son $\ce{Ag2CrO4}$ ($\ce{Kps = 1,9 * 10^{-12}}$) y $\ce{Ag2SO4}$ ($\ce{Kps = 1,6 * 10^{-5}}$). Como ambas tienen la misma estequiometría ($2:1$), se requiere una concentración mucho menor de $\ce{Ag+}$ para superar el $\ce{Kps}$ del cromato de plata, por lo que **precipitará primero $\ce{Ag2CrO4}$**.
 
@@ -1120,7 +1162,7 @@ Es el efecto conocido como “**ión común**”, que es de gran utilidad para e
 
 **Nota sobre ácidos débiles e ion común**: Aunque un ácido débil como el $\ce{HF}$ esté solo parcialmente disociado en disolución acuosa ($\ce{HF + H2O \leftrightarrows F- + H3O+}$), aporta iones $\ce{F-}$ al medio. Si añadimos $\ce{HF}$ a una disolución saturada de un fluoruro poco soluble (como $\ce{BaF2}$ o $\ce{MgF2}$), el aumento en $[\ce{F-}]$ produce igualmente el **efecto del ion común**, desplazando el equilibrio de solubilidad hacia la formación de sólido y disminuyendo su solubilidad.
 
-**Ejemplo**
+### **Ejemplo**: {: .caja-subtitulo2}
 
 A 25 $^{\circ}$C la solubilidad del $\ce{PbI2}$ en agua pura es 0,7 g/L. Calcule:
 
