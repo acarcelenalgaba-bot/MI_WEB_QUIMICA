@@ -1162,7 +1162,7 @@ $$
 
 De la definición de producto de solubilidad se deduce que, al aumentar la concentración de uno de los iones que forman el precipitado, la concentración del otro debe disminuir con el objetivo de que $\ce{Kps}$ permanezca constante.
 
-Es el efecto conocido como “**ión común**”, que es de gran utilidad para el análisis químico, y concretamente para reducir la solubilidad de muchos precipitados, o para precipitar totalmente un ion usando un exceso de agente precipitante. Veámoslo con un ejemplo.
+Es el efecto conocido como “**ión común**”, que es de gran utilidad para el análisis químico, y concretamente para **reducir la solubilidad** de muchos precipitados, o para precipitar totalmente un ion usando un exceso de agente precipitante. Veámoslo con un ejemplo.
 
 **Nota sobre ácidos débiles e ion común**: Aunque un ácido débil como el $\ce{HF}$ esté solo parcialmente disociado en disolución acuosa ($\ce{HF + H2O \leftrightarrows F- + H3O+}$), aporta iones $\ce{F-}$ al medio. Si añadimos $\ce{HF}$ a una disolución saturada de un fluoruro poco soluble (como $\ce{BaF2}$ o $\ce{MgF2}$), el aumento en $[\ce{F-}]$ produce igualmente el **efecto del ion común**, desplazando el equilibrio de solubilidad hacia la formación de sólido y disminuyendo su solubilidad.
 
